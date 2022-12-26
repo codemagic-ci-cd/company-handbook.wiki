@@ -1,1 +1,24 @@
 It is important to take time off to recharge batteries and refresh the mind so you can come back to Codemagic with renewed energy and be prepared to do your best work ever!
+
+# A Codemagic Team Members Guide to Time Off
+
+Paid time off is in addition to any [official public holidays](https://www.timeanddate.com/holidays/) that apply to the country where you live.
+
+- Please coordinate with your Team Lead before taking time off, especially during popular or official holidays, so that we can ensure business continuity. Check your Team's Google Calendar to see other vacations and plan your time off:
+  - [Dev Team Vacations](https://calendar.google.com/calendar/u/0?cid=Y185NjZjNzhiYmU3NGY4M2MyZTIxODg2MTc4ZTNlOGVmZDg1MGFhOTIyOTc3MDRlZmY2MzM3NGMyM2NkNzQ0MGZhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
+- As a guideline, you should inform your Team Lead of your planned PTO at least a week ahead.
+- We encourage all team members to take time off for holidays observed in their country.
+- You don't need to worry about taking time off to go to the gym, take a nap, go grocery shopping, do household chores, help someone, take care of a loved one, etc. If you have urgent tasks, but something comes up or takes longer than expected, just ensure the rest of the team knows (check out your Team's handbook for more information if applicable).
+
+## Communicating Your Time Off
+
+1. As outlined above, it's expected that you provide your Team Lead and team members who may expect to work with you with as much advanced notice as possible about your planned time off.
+2. Your Team Lead is responsible to add your time off to Team's Google Calendar.
+3. Decline any meetings you will not be present for so the organizer can make appropriate arrangements.
+   - If you are the organizer of any meetings, cancel or move them.
+4. It may be useful to share your planned time off as an **FYI** on your team's Slack channel(s); especially if you lead a team.
+5. All Estonian employees should sign and fill out [vacation request](https://docs.google.com/document/d/17pTOv8nLzsxiuuhpHBc9WFDAVZuM1S8OZ2fG7vlmTBc/edit?usp=sharing) and send it to accounting@nevercode.io
+
+## Sick Time
+
+TBD
