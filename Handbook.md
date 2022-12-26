@@ -1,3 +1,3 @@
 # Administration
 
-- [Paid time off](/paid-time-off)
+- [Paid time off](./Paid-time-off)
