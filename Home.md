@@ -1,1 +1,5 @@
-Welcome to the company-handbook wiki!
+# Handbook
+
+## Administration
+
+- [Paid time off](./Paid-time-off)
