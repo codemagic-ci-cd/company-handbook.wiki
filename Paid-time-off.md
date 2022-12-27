@@ -2,11 +2,11 @@ It is important to take time off to recharge batteries and refresh the mind so y
 
 # A Codemagic Team Members Guide to Time Off
 
-Paid time off is in addition to any [official public holidays](https://www.timeanddate.com/holidays/) that apply to the country where you live.
+Paid time off (_PTO_) is in addition to any [official public holidays](https://www.timeanddate.com/holidays/) that apply to the country where you live.
 
 - Please coordinate with your Team Lead before taking time off, especially during popular or official holidays, so that we can ensure business continuity. Check your Team's Google Calendar to see other vacations and plan your time off:
   - [Dev Team Vacations](https://calendar.google.com/calendar/u/0?cid=Y185NjZjNzhiYmU3NGY4M2MyZTIxODg2MTc4ZTNlOGVmZDg1MGFhOTIyOTc3MDRlZmY2MzM3NGMyM2NkNzQ0MGZhQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
-- As a guideline, you should inform your Team Lead of your planned PTO at least a week ahead.
+- As a guideline, you should inform your Team Lead of your planned _PTO_ at least a week ahead.
 - We encourage all team members to take time off for holidays observed in their country.
 - You don't need to worry about taking time off to go to the gym, take a nap, go grocery shopping, do household chores, help someone, take care of a loved one, etc. If you have urgent tasks, but something comes up or takes longer than expected, just ensure the rest of the team knows (check out your Team's handbook for more information if applicable).
 
