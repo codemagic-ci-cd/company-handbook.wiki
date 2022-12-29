@@ -16,8 +16,9 @@ Paid time off (_PTO_) is in addition to any [official public holidays](https://w
 2. Your Team Lead is responsible to add your time off to Team's Google Calendar.
 3. Decline any meetings you will not be present for so the organizer can make appropriate arrangements.
    - If you are the organizer of any meetings, cancel or move them.
-4. It may be useful to share your planned time off as an **FYI** on your team's Slack channel(s); especially if you lead a team.
-5. All Estonian employees should sign and fill out [vacation request](https://docs.google.com/document/d/17pTOv8nLzsxiuuhpHBc9WFDAVZuM1S8OZ2fG7vlmTBc/edit?usp=sharing) and send it to accounting@nevercode.io
+4. If you use Calendly, make sure you marked your time off as `Unavailable`.
+5. It may be useful to share your planned time off as an **FYI** on your team's Slack channel(s); especially if you lead a team.
+6. All Estonian employees should sign and fill out [vacation request](https://docs.google.com/document/d/17pTOv8nLzsxiuuhpHBc9WFDAVZuM1S8OZ2fG7vlmTBc/edit?usp=sharing) and send it to accounting@nevercode.io
 
 # Sick Time
 
