@@ -1,4 +1,4 @@
-This page is designed to give guidelines when thinking about Codemagic official accounts in Twitter. This page should help YOU answer the question "what should we post to Twitter" and "should we post this to Twitter"
+This page is designed to give guidelines when thinking about Codemagic official account in Twitter. This page should help YOU answer the question "what should we post to Twitter" and "should we post this to Twitter"
 
 Feel free to add more items to this list, but let's discuss them first during our DevRel weekly meetings. The idea with this page specifically is to NOT give you specific answers, but rather give some guidelines about what to consider. 
 
