@@ -19,7 +19,7 @@ The core value we provide is to enable people to do agile software development b
 
 **What is the difference between value proposition and unique selling points?**
 1. Value proposition is related to the core value of what is provided to the users - in our case continuous integration and delivery.
-2. Unique selling points are related to why us and not others. First people should to understand what it is that we do and if they decide that we would be useful then it is our job to say why we are unique and they should choose us over others. 
+2. Unique selling points are related to why us and not others. First people should understand what it is that we do and if they decide that we would be useful then it is our job to say why we are unique and they should choose us over others. 
 
 ## What is continuous integration and delivery?
 
