@@ -12,4 +12,4 @@ If in doubt about whether your activity of interest is something we can support 
 
 ## Applying for Personal Growth and Development Benefit
 
-Each team has a budget to support team members’ growth and development. You should fill out the [Personal Growth and Development Benefit form]() to apply for the benefit and present it to your team lead for evaluation. Your team Lead will then make a decision as to whether we can support your chosen activity and the extent to which the expenses can be reimbursed.
+Each team has a budget to support team members’ growth and development. You should fill out the [Personal Growth and Development Benefit form](https://docs.google.com/document/d/1k7Ix_vnu379ZIh23K3W-ItMKW3T-Se2Gw73Ml7LxI6o/edit?usp=sharing) to apply for the benefit and present it to your team lead for evaluation. Your team Lead will then make a decision as to whether we can support your chosen activity and the extent to which the expenses can be reimbursed.
