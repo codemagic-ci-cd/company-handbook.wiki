@@ -11,5 +11,10 @@ Don't worry too much when posting on Twitter :) it's not a mission critical plac
 4. Twitter is not a place where Codemagic gets new customers. 
 5. We have not defined what Twitter is for, but some people in our team seem to care about keeping Twitter alive and some people in the community engage with Codemagic on Twitter so it definitely has some value.
 
+Mistakes to avoid:
+1. Half-truths. For example you CANNOT DEVELOP iOS APPS WITHOUT A MAC COMPUTER! Codemagic is not some silver bullet that will solve all your problems and eliminate the need to understand basic software development principles. Yes we make things easier, but you should still be able to think with your own head and we should rather try to help people in that rather than say switch your brain off and let us take care of it. We're not a consulting service.  
+
+
+
 
 
