@@ -25,3 +25,11 @@ Paid time off (_PTO_) is in addition to any [official public holidays](https://w
 Take time off if you are unwell. This does not count towards your PTO if it is one or two days. This is assuming you need a day or two off, then just take them.
 
 If you need more than 2 days off, please speak to your team lead so we can work out a plan. In some countries, we may be required to request a doctor's note from you.
+
+# Bereavement policy
+
+This time does not count towards your PTO
+
+If you lost a family member, close relative or child you need to take some time off.  Whether it is to plan for the funeral or recover emotionally and mentally. Please talk to your team lead when you need to take time off and during your time off please let us know every now and then how you are doing.
+
+We can accommodate up to 2 weeks of paid time off. Anything longer than that needs to be agreed on separately and you may need to use your PTO days. 
