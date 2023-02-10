@@ -20,6 +20,8 @@ Paid time off (_PTO_) is in addition to any [official public holidays](https://w
 5. It may be useful to share your planned time off as an **FYI** on your team's Slack channel(s); especially if you lead a team.
 6. All Estonian employees should sign and fill out [vacation request](https://docs.google.com/document/d/17pTOv8nLzsxiuuhpHBc9WFDAVZuM1S8OZ2fG7vlmTBc/edit?usp=sharing) and send it to accounting@nevercode.io
 
-# Sick Time
+# Sick leave
 
-TBD
+Take time off if you are unwell. This does not count towards your PTO if it is one or two days. This is assuming you need a day or two off, then just take them.
+
+If you need more than 2 days off, please speak to your team lead so we can work out a plan. In some countries, we may be required to request a doctor's note from you.
