@@ -1,4 +1,4 @@
-It is important to take time off to recharge batteries and refresh the mind so you can come back to Codemagic with renewed energy and be prepared to do your best work ever!
+It is important to take time off to recharge batteries and refresh the mind so you can come back to Codemagic with renewed energy and be prepared to do your best work ever! Everyone gets 29 days of paid time off in a year. You earn these holidays progressively as you work in the company. That being said if you want to go on holiday wihtout having the required PTO days in your reserve talk to your team lead and see if it would still be possible!
 
 # A Codemagic Team Members Guide to Time Off
 
@@ -12,7 +12,11 @@ Paid time off (_PTO_) is in addition to any [official public holidays](https://w
 
 # Counting PTO days
 
-Everyone gets 29 days of paid time off in a year. Public holidays do not count towards PTO. This means if you request time off for 1 week from Monday to Monday (returning to work on next Monday) then you use 5 PTO days. If on the other hand there was a public holiday on Friday you will have used 4 PTO days instead because public holidays do not count towards PTO. You should still request for PTO by stating the time you will go on vacation and time time you will return to work. We will calculate the days you have remaining.  
+Public holidays do not count towards PTO. This means if you request time off for 1 week from Monday to Monday (returning to work on next Monday) then you use 5 PTO days. If on the other hand there was a public holiday on Friday you will have used 4 PTO days instead because public holidays do not count towards PTO. You should still request for PTO by stating the time you will go on vacation and time time you will return to work. We will calculate the days you have remaining.  
+
+# Carrying over PTO days from one year to another
+
+Your PTO day balance at the end of the year will be carried over to the next year. However, you cannot carry over your PTO balance twice. This means you cannot start the year with over 29 days of PTO. 
 
 # Communicating Your Time Off
 
