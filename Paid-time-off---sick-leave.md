@@ -10,6 +10,10 @@ Paid time off (_PTO_) is in addition to any [official public holidays](https://w
 - We encourage all team members to take time off for holidays observed in their country.
 - You don't need to worry about taking time off to go to the gym, take a nap, go grocery shopping, do household chores, help someone, take care of a loved one, etc. If you have urgent tasks, but something comes up or takes longer than expected, just ensure the rest of the team knows (check out your Team's handbook for more information if applicable).
 
+# Counting PTO days
+
+Everyone gets 29 days of paid time off in a year. Public holidays do not count towards PTO. This means if you request time off for 1 week from Monday to Monday (returning to work on next Monday) then you use 5 PTO days. If on the other hand there was a public holiday on Friday you will have used 4 PTO days instead because public holidays do not count towards PTO. You should still request for PTO by stating the time you will go on vacation and time time you will return to work. We will calculate the days you have remaining.  
+
 # Communicating Your Time Off
 
 1. As outlined above, it's expected that you provide your Team Lead and team members who may expect to work with you with as much advanced notice as possible about your planned time off.
