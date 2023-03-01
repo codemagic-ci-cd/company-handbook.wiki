@@ -1,4 +1,6 @@
-It is important to take time off to recharge batteries and refresh the mind so you can come back to Codemagic with renewed energy and be prepared to do your best work ever! Everyone gets 29 days of paid time off in a year. You earn these holidays progressively as you work in the company. That being said if you want to go on holiday wihtout having the required PTO days in your reserve talk to your team lead and see if it would still be possible!
+It is important to take time off to recharge batteries and refresh the mind so you can come back to Codemagic with renewed energy and be prepared to do your best work ever! 
+
+Everyone gets 29 days of paid time off in a year. You earn these holidays progressively as you work in the company. That being said if you want to go on holiday wihtout having the required PTO days in your reserve talk to your team lead and see if it would still be possible!
 
 # A Codemagic Team Members Guide to Time Off
 
