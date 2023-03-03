@@ -1,6 +1,8 @@
 # Why this guide exists? 
 
-This is for people that have made a package or mobile app that uses Codemagic product and is accessible for the public. We have made these guidelines in order to help you and us at the same time. There may easily be situations when people think that you, the author of an application or package work at Codemagic and Codemagic is responsible for maintaining said application or package. 
+This is for people that have made a package or mobile app that uses Codemagic product and is accessible for the public. We have made these guidelines in order to help you and us at the same time. 
+
+There may easily be situations when people think that you, the author of an application or package, work at Codemagic and Codemagic is responsible for maintaining said application or package. We should clearly communicate these expectations. 
 
 1. The Naming and Design of the App
 
