@@ -4,6 +4,8 @@ This is for people that have made a package or mobile app that uses Codemagic pr
 
 There may easily be situations when people think that you, the author of an application or package, work at Codemagic and Codemagic is responsible for maintaining said application or package. We should clearly communicate these expectations. 
 
+If you are interested in creating a third-party app using the Codemagic API, here are some guidelines to follow:
+
 ## 1. The Naming and Design of the App
 
 To clearly distinguish that the app is a third party client app and an "unofficial" Codemagic application, make it clear. You should write that "this application is not affiliated with codemagic.io product" or "I do not work at Codemagic and this is an unofficial Codemagic application/package”.
@@ -17,8 +19,6 @@ If you are creating marketing or promotional materials for your third-party app,
 If you found this page and are interested in getting started with the app here's what you can do!
 
 Codemagic REST API allows you to integrate your CI/CD builds with other tools or to manage advanced workflow chains. You can also use it to create a third-party client app, providing greater flexibility and functionality to you or your team.
-
-If you are interested in creating a third-party app using the Codemagic API, here are some guidelines to follow:
 
 ## 3. Familiarize Yourself with the Codemagic API
 
