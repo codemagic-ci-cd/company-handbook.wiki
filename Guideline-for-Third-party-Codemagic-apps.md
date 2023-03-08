@@ -16,7 +16,7 @@ It should be clear that the app is not affiliated with Codemagic, so please do n
 
 If you are creating marketing or promotional materials for your third-party app, use the [Codemagic Press Kit](https://codemagic.io/press-kit/). This includes Codemagic's logos, blog header images, and the vector library you can use to promote your app while following Codemagic brand guidelines.
 
-If you found this page and are interested in getting started with the app here's what you can do!
+**If you found this page and are interested in getting started with the app here's what you can do!**
 
 Codemagic REST API allows you to integrate your CI/CD builds with other tools or to manage advanced workflow chains. You can also use it to create a third-party client app, providing greater flexibility and functionality to you or your team.
 
