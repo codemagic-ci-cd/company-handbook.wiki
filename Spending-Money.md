@@ -1,0 +1,126 @@
+We encourage you to spend money for the benefit of the company. It seems quite frequent that people are hesitant to spend trivial amount of $75 or $20 for a product or service in order to test or benchmark something or in whatever way spend money that will help them do their job. 
+
+We haven't really investigated where this fear or mentality comes from, but this page is meant to exist to ENCOURAGE you to spend money for the benefit of the company and if it helps you to do your job. 
+
+# Spending money
+
+Codemagic provides the team with equipment to work, co-working space if you need it and we also cover your travel expenses whether it’s a business trip or you’re coming for a team event. 
+
+# Work equipment
+
+Codemagic provides you with a laptop to work with. We also provide you with a keyboard, mouse, laptop stand, monitor if you need it. Some people prefer to work from a co-working space and we can pay for your desk there. 
+
+## Laptops
+
+We'd prefer you to use an Apple laptop at work. This is because most of us use this as well so it’s good to keep consistency across work computers. This means for the company that everyone can use the same software, and as we get bigger, it'll mean we're dealing with less suppliers. 
+
+- For engineering roles, we recommend using MacBook Pro M2 Pro. From our experience basic configuration with 16GB RAM and 512GB SSD disk is enough for comfortable development. Choose between 14-inch or 16-inch model depends on your mobility preferences.
+- For all other roles, we currently recommend a MacBook Air M2 in basic configuration.
+
+These are just general guidelines - the most important thing is that you select the model that is appropriate for *your* needs. If your requirements are different to the guidelines above please just ask.
+
+### Getting your first laptop
+
+**If you’re based in Europe**
+
+We partner with Apple reseller iDeal in Estonia and Nord Varaliising, a leasing company in Estonia. 
+
+**First** pick out the computer you want and tell your team lead
+
+pick the computer from [https://www.ideal.ee/](https://www.ideal.ee/)
+
+You need to provide these details:
+
+- model
+- memory
+- keyboard. It’s also possible to order a model with US-layout even it’s not available on the site, but usually it takes a long time to wait.
+
+Let us know if you also want an external keyboard (which one) and whether you want the mouse as well.
+
+**Second** wait for confirmation if this is available now or we need to wait a long time to get it. If we need to wait for 6+ weeks it may be better to pick a model they have available immediately. 
+
+**Third** provide your address and mobile phone number for the delivery
+
+**If you’re based outside of Europe**
+
+It wouldn’t make sense to send computers across the world because of the fees and taxes with importing goods. Instead let us know which computer you want and buy the computer from your local Apple store using company card for example. 
+
+<aside>
+⚠️ Make sure to keep receipt and request for invoice to be made out to:
+
+Nevercode OÜ
+
+VAT: EE101807487
+
+Akadeemia 3, Tartu 51003, Estonia
+
+</aside>
+
+### Upgrading your laptop
+
+**If you’re based in Europe**
+
+**we typically upgrade laptops every 3 years**. In order to upgrade the computer go through the exact same procedure again. Only difference is that this time you need to send the computer back to where you got it from. 
+
+We recommend you use UPS and ask your team lead for the address. We will need to provide you with the return tag, which you will need to print out and stick on a box so the UPS delivery guy can deliver it to the leasing company. 
+
+While you are returning your current computer (or buying it out if you prefer) you can already place order for the new one. 
+
+**getting latest computer before 3 years**
+
+we need to ask the leasing company how much they want us to pay on the remaining value of the contract. Then we can get out of the contract and start a new one. They are usually friendly and accommodating if you need a new computer for a good reason. 
+
+On the other hand if you want a new computer because you just want the latest model then you will need to buy it for your own money. 
+
+**If you’re based outside of Europe**
+
+If you’re based outside of Europe then we currently do not have a policy around upgrading laptops. If you need to upgrade it because it’s becoming difficult to work with I’m sure we can help you out. 
+
+On the other hand if you want to upgrade the computer because you want the latest model you will need to use your own money for that. 
+
+## co-working space
+
+Some people prefer to work from a co-working space. That’s completely fine. In Tartu, Estonia we have some desks at Mobi Space. If you’re interested in working at a co-working space outside of Tartu then pick the co-working space you want to work from and try it out. 
+
+We recommend you first test it for a month before committing to working from there.
+
+# Travel + expenses
+
+If you’re traveling for work this page will help you understand how to expense your work trip and receive travel money
+
+**BUY HEALTH INSURANCE**
+
+if you are traveling abroad please buy health insurance. We will compensate for it. We recommend using [safetywing.com](http://safetywing.com/)
+
+## **How to buy transportation and accommodation with company card?**
+
+We use TravelPerk for booking flights and accommodation. Ask your team lead to invite you onto TravelPerk and you can go ahead and book your flights and accommodation there.
+
+Be aware! there has been a case when one of our team members booked a hotel through travelperk in Ahmedabad India and the hotel refused to accept this booking even though money was taken from the account.
+
+IF YOU GET INTO TROUBLE WHEN ON A BUSINESS TRIP contact your team lead is here [https://docs.google.com/spreadsheets/d/1dWU2gFzwavezxSIsvDxeprAh18khWFpgu7Ow1iSSfmA/edit#gid=0](https://docs.google.com/spreadsheets/d/1dWU2gFzwavezxSIsvDxeprAh18khWFpgu7Ow1iSSfmA/edit#gid=0)
+
+##Will company give me an allowance?
+
+€50/day when you are away for business. This is so you can use a daily allowance for everyday expenses like food and transportation.
+
+1. If you are an employee then you need to tell accounting the days you will be on business trip.
+2. if you are a contractor you need to add this expense as a business trip to your next invoice
+3. if you are employed through an employer of record service like Deel or Remote then you need to use the platform to request for allowance or expense receipts.
+
+##What about train tickets to and from airport or to a different city?
+
+1. If you are an employee then you need to take picture of the receipt and send to accounting in order to get reimbursement.
+2. if you are a contractor you need to add this expense as a business trip to your next invoice
+3. if you are employed through an employer of record service like Deel or Remote then you need to use the platform to request for allowance or expense receipts.
+
+##Buying software
+
+If you would like to buy a new software product then ask your team lead to buy it using their company card. For one-off payments, virtual card numbers should be used.
+
+If you're a team lead consider creating a new virtual card for one-off payments e.g. google developer licence. 
+
+What products you should make a good case for buying
+1. new collaboration products that require other teams to change their processes
+
+
