@@ -7,7 +7,7 @@ Below are well-known open-source iOS projects that include a `codemagic.yaml` wo
 
 The projects mentioned below are popular, widely used, and have a range of features that can stress test the hardware, making them a good representation of the typical workload the M1 Mac Mini and Mac Pro can handle.
 
-While the [sample projects](https://github.com/codemagic-ci-cd/codemagic-sample-projects) and templates help you get started with Codemagic, these benchmarks provide an understanding of the build time differences at a scale.
+While the [sample projects](https://github.com/codemagic-ci-cd/codemagic-sample-projects) and templates help you get started with Codemagic, these benchmarks provide an understanding of the build time differences at scale.
 
 ### [Xcode Benchmark](https://github.com/devMEremenko/XcodeBenchmark)
 *XcodeBenchmark* is a framework that includes 42 popular CocoaPods libraries and 70+ dependencies. It tests the build times of the different Apple Silicon/Intel machines.
