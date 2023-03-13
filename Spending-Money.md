@@ -114,7 +114,7 @@ IF YOU GET INTO TROUBLE WHEN ON A BUSINESS TRIP contact your team lead is here 
 2. if you are a contractor you need to add this expense as a business trip to your next invoice
 3. if you are employed through an employer of record service like Deel or Remote then you need to use the platform to request for allowance or expense receipts.
 
-## Buying software
+# Buying software
 
 If you would like to buy a new software product then ask your team lead to buy it using their company card. For one-off payments, virtual card numbers should be used.
 
