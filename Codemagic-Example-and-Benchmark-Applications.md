@@ -1,5 +1,7 @@
 This document covers the example apps we use, providing examples of real-world open-source projects.
 
+repo link: https://github.com/nevercode-rudrank/Benchmarks/blob/master/README.md
+
 Example apps benchmark the M1 Mac Mini and Mac Pro machines to represent typical real-world use cases when building and testing on Codemagic. These apps are used to test the performance and compare the overall build times, providing a baseline for users to evaluate the differences between the two machines.
 
 ## iOS Benchmarks
