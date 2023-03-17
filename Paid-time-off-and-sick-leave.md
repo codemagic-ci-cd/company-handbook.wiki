@@ -1,0 +1,47 @@
+# Paid time off and sick leave
+
+It is important to take time off to recharge batteries and refresh your mind so you can come back to Codemagic with renewed energy and be prepared to do your best work ever!
+
+Everyone gets 29 days of paid time off in a year. You earn these holidays progressively as you work in the company. That being said if you want to go on holiday without having the required PTO days in your reserve talk to your team lead and see if it would still be possible!
+
+# A Codemagic Team Members Guide to Time Off
+
+Paid time off (*PTO*) is in addition to any [official public holidays](https://www.officeholidays.com/countries) that apply to the country where you live. We use BambooHR available at [nevercode.bamboohr.com](http://nevercode.bamboohr.com/) in the team to help with requesting time off. Here’s how to get started with taking paid time off
+
+- Please coordinate with your Team Lead before taking time off, especially during popular or official holidays, so that we can ensure business continuity.
+- As a guideline, you should inform your Team Lead of your planned *PTO* at least a week ahead by making a request in the BambooHR platform and notifying them through slack. Your Team Lead will look over the request and approve it (if it is suitable for the team).
+    - If you are employed via Remote or Deel please use their respective platforms to request for time off.
+- You don't need to worry about taking time off to go to the gym, take a nap, go grocery shopping, do household chores, help someone, take care of a loved one, etc. If you have urgent tasks, but something comes up or takes longer than expected, just ensure the rest of the team knows (check out your Team's handbook for more information if applicable).
+
+# Counting PTO days
+
+Public holidays do not count towards PTO. This means if you request time off for 1 week from Monday to Monday (returning to work on next Monday) then you use 5 PTO days. If on the other hand there was a public holiday on Friday you will have used 4 PTO days instead because public holidays do not count towards PTO. You should still request for PTO by stating the time you will go on vacation and time time you will return to work. We will calculate the days you have remaining.
+
+# Carrying over PTO days from one year to another
+
+Your PTO day balance at the end of the year will be carried over to the next year. However, you cannot carry over your PTO balance twice. This means you cannot start the year with over 29 days of PTO.
+
+# Communicating Your Time Off
+
+1. As outlined above, it's expected that you provide your Team Lead and team members who may expect to work with you with as much advanced notice as possible about your planned time off.
+2. Make a time off request through BambooHR platform, so it would be visible to everybody.
+3. Set your gmail setting to out of office.
+4. If you are the organizer of any meetings, cancel or move them.
+5. If you use Calendly, make sure you marked your time off as `Unavailable`.
+6. It may be useful to share your planned time off as an **FYI** on your team's Slack channel(s); especially if you lead a team.
+
+# Sick leave
+
+Take time off if you are unwell. This does not count towards your PTO if it is one or two days. This is assuming you need a day or two off, then just take them.
+
+If you need more than 2 days off, please speak to your team lead so we can work out a plan. In some countries, we may be required to request a doctor's note from you.
+
+Also, please add the Sick Leaves to BambooHR so it would be visible to your teammates.
+
+# Bereavement policy
+
+This time does not count toward your PTO.
+
+If you lost a family member, close relative or a child you need to take some time off. Whether it is to plan for the funeral or recover emotionally and mentally. Please talk to your Team Lead when you need to take time off and during your time off please let us know every now and then how you are doing.
+
+We can accommodate up to 2 weeks of paid time off. Anything longer than that needs to be agreed on separately and you may need to use your PTO days.
