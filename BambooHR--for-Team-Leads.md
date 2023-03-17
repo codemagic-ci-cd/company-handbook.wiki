@@ -14,9 +14,10 @@ Nevercode is using the [BambooHR](https://nevercode.bamboohr.com/) software mana
 To ease up the onboarding process, please follow these steps:
 
 1. **Adding team member to BambooHR:** To add a new employee, use the [People](https://nevercode.bamboohr.com/employees/list?pin) page and click on the New Employee. 
-2. ************Assign him/her onboarding tasks:************ You can do it from the profile of the team member by choosing from the sub-menu Onboarding. It is recommended to set up the onboarding list beforehand from the [Settings](https://nevercode.bamboohr.com/settings/tasklists/edit.php?type=onboarding). You can also add employee-specific task to the new team member.
-3. ********************************************************************Inviting team member to BambooHR:******************************************************************** Once you are ready with the profile, you can invite your new team member to the platform by going to their profile page and form the Settings choose “BambooHR access level –> Employees”. 
-4. ************************************Onboarding email:************************************ It is recommended to ask your new team member to look over their information on their profile to confirm all the information is correct. 
+2. Add missing holidays to BambooHR holidays and assign to the new employee if they are joining from a new location.
+3. ************Assign him/her onboarding tasks:************ You can do it from the profile of the team member by choosing from the sub-menu Onboarding. It is recommended to set up the onboarding list beforehand from the [Settings](https://nevercode.bamboohr.com/settings/tasklists/edit.php?type=onboarding). You can also add employee-specific task to the new team member.
+4. ********************************************************************Inviting team member to BambooHR:******************************************************************** Once you are ready with the profile, you can invite your new team member to the platform by going to their profile page and form the Settings choose “BambooHR access level –> Employees”. 
+5. ************************************Onboarding email:************************************ It is recommended to ask your new team member to look over their information on their profile to confirm all the information is correct. 
 
 ## Managing your team’s vacations
 
