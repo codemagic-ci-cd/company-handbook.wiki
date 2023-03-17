@@ -36,6 +36,8 @@ Take time off if you are unwell. This does not count towards your PTO if it is o
 
 If you need more than 2 days off, please speak to your team lead so we can work out a plan. In some countries, we may be required to request a doctor's note from you.
 
+This is the case for example in Estonia where you need to register your sick leave with family doctor (GP) in order for national health insurance to compensate your salary instead of the employer. 
+
 Also, please add the Sick Leaves to BambooHR so it would be visible to your teammates.
 
 # Bereavement policy
