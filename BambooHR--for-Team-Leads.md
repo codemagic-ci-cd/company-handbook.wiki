@@ -19,6 +19,8 @@ To ease up the onboarding process, please follow these steps:
 4. ********************************************************************Inviting team member to BambooHR:******************************************************************** Once you are ready with the profile, you can invite your new team member to the platform by going to their profile page and form the Settings choose “BambooHR access level –> Employees”. 
 5. ************************************Onboarding email:************************************ It is recommended to ask your new team member to look over their information on their profile to confirm all the information is correct. 
 
+you can decide when to start with this process of creating BambooHR profile for the employee, but I recommend already creating the new person profile before them joining and then changing access level once they have their @nevercode email
+
 ## Managing your team’s vacations
 
 All vacations should be recorded in BambooHR software as it is linked with the accounting. When your team member would like to take a vacation they should ****Request a time off**** from their BambooHR [Home](https://nevercode.bamboohr.com/home) screen. You as the team member will have the chance to Approve/Disapprove.
