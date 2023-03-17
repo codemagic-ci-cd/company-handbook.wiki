@@ -54,4 +54,69 @@ Slack is used differently in different organizations. Here are some guidelines f
 
 # Requesting for resources from other teams
 
-To come next
+At Codemagic we give team leads freedom to manage their teams as they see fit. In return it is team leads responsibility to make sure they can work well cross-functionally. 
+
+We are a relatively young company, but we already have some personalities forming in different teams. In general people are easily distracted because we all want to help each other. However, it makes planning and working together as a team difficult if we go off tangent too much, which is why requesting for significant time/resource should go through a process that each team is comfortable with. 
+
+Requesting for resources means that you request somebody to take significant amount of time out of their day and focus on things other than what is their current task. This does not include for example quick feedback on reading an article or responding to a product idea etc. An example of requesting for resources is for example filling in a security questionnaire or asking devrel team to dogfood a feature or take part of a webinar/conference or write an article. 
+
+## Product team (Team Lead is Mikhail Tokarev)
+
+Rule of 👍
+
+- you communicate your goal, not a solution you want to see. This helps to prioritise your request or suggest alternative solutions what can be delivered faster.
+
+### Issue escalating
+
+TBD
+
+### New product features & ideas
+
+TBD
+
+### Marketing requests
+
+TBD
+
+### Pre-sale activity
+
+TBD
+
+### Data analysis/information requests
+
+TBD
+
+### Custom or 3rd party tools
+
+TBD
+
+## DevRel team (3 people) - Team Lead is Martin Jeret
+
+DevRel team is relatively new. Started in 2021 Nov. 
+
+If you would like to request resources from DevRel team then please ask it in #devrel channel first. We also have our weekly meetings on Tuesday 10am Estonian time. You are welcome to join! Ask in #devrel channel to join and add your agenda item ahead of time to the meeting doc https://docs.google.com/document/d/1K9fShJvkudMAdPBSraizFQpsrsoA7DLapIsV6MDMt94/edit 
+
+## Marketing team (4 people) - Team Lead is Antonio Mimmo
+
+Marketing requests can be raised in #marketing channel and also on marketing meetings, which take place Tuesday after DevRel meeting 11am Estonian time.  meeting doc: https://docs.google.com/document/d/1fJ_f2GRvDn1tF1GFETJmz87ojZ9pepP0JtJc4dicJzc/edit. Add your name and request to the document for the marketing team to discuss. 
+
+## Open Source Engineering team (7 people) - Team Lead is Helina Ariva
+
+Open Source Engineering team 
+
+## Customer Engineering team (7 people) - Team Lead is Kevin Suhajda
+
+The Customer Engineering team takes care of customer support, sales and acquisition.
+
+### Customer support engineers:
+
+- Giving technical support to billing enabled customers via the Intercom chat widget.
+- Supporting free tier customers on channels such as Community Slack and GitHub discussions.
+- Responsible for customer retention.
+
+### Solutions engineers:
+
+- Responsible for evaluations and POCs (Proof of Concepts).
+- Deal with inbound prospects, demos and technical sales.
+- Adding sample projects that demonstrate product value.
+- Responsible for growing the number of HVC (High Value Customers).
