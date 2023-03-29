@@ -6,7 +6,7 @@ Everyone gets 29 days of paid time off in a year. You earn these holidays progre
 
 # A Codemagic Team Members Guide to Time Off
 
-Paid time off (*PTO*) is in addition to any [official public holidays](https://www.officeholidays.com/countries) that apply to the country where you live. We use BambooHR available at [nevercode.bamboohr.com](http://nevercode.bamboohr.com/) in the team to help with requesting time off. Here’s how to get started with taking paid time off
+Paid time off (*PTO*) is in addition to any [official public holidays](https://www.officeholidays.com/countries) that apply to the country where you live. We use BambooHR available at [nevercode.bamboohr.com](http://nevercode.bamboohr.com/) in the team to help with requesting time off. Here’s how to get started with taking paid time off (**this applies for ALL team members, including Estonia,** except for people employed via Deel or Remote)
 
 - Please coordinate with your Team Lead before taking time off, especially during popular or official holidays, so that we can ensure business continuity.
 - As a guideline, you should inform your Team Lead of your planned *PTO* at least a week ahead by making a request in the BambooHR platform and notifying them through slack. Your Team Lead will look over the request and approve it (if it is suitable for the team).
