@@ -32,6 +32,10 @@ Your PTO day balance at the end of the year will be carried over to the next yea
 
 # Sick leave
 
+Study leave is available for matriculated students in higher education (excluding post doctors) taking exams and is available up to 14 days per year in addition to your average PTO days. 
+
+# Sick leave
+
 Take time off if you are unwell. This does not count towards your PTO if it is one or two days. This is assuming you need a day or two off, then just take them.
 
 If you need more than 2 days off, please speak to your team lead so we can work out a plan. In some countries, we may be required to request a doctor's note from you.
