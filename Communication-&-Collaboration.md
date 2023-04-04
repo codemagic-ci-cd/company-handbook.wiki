@@ -64,29 +64,54 @@ Requesting for resources means that you request somebody to take significant amo
 
 Rule of 👍
 
-- you communicate your goal, not a solution you want to see. This helps to prioritise your request or suggest alternative solutions what can be delivered faster.
+- communicate your goal, not a solution you want to see. This helps to prioritize your request or suggest alternative solutions that can be delivered faster.
 
 ### Issue escalating
 
-TBD
+There are several cases when you might want to escalate an issue:
+
+- a service disruption affects all or the majority of users.
+- an issue blocking app releases reported by several different teams.
+- an issue reported by High-Value Customer and for different reasons ignored for a long time.
+- a security incident posted in public channels (don’t confuse it with vulnerability reports on `info@` email)
+
+All issue escalations should be raised in the `#cm-help` channel. When you provide the reason for the escalation, you can tag a specific `@dev-` group depending on the nature of the issue.
+
+<aside>
+❗ **Only in the case of service disruption:** if no one is replying in Slack for 30 minutes or longer, you can call the responsible persons on their mobile phone, in the following order:
+1. `@tokarev` (CTO)
+2. `@vladimir` (Senior Software Engineer)
+3. `@priit` (Senior Software Engineer)
+You can find the phone number in Slack or in BambooHR.
+
+</aside>
 
 ### New product features & ideas
 
-TBD
+Please post your idea in the `#cm-ideas` channel. Thank you! 🙌
+
+### Pre-sale & sales activity
+
+Currently, we aim to handle pre-sale activities inside the Customer Engineering team. If for some reason you need to involve the Product team, it should be agreed with the CTO first. Use the `#sales` channel or CFM meeting to share the sales opportunity and the problem you need help with.
 
 ### Marketing requests
 
-TBD
+Marketing requests should be raised in the `#marketing` channel.
 
-### Pre-sale activity
+<aside>
+⚠️ We used to have a practice where the marketing team requested changes in direct messages — this should be avoided in all cases.
 
-TBD
+</aside>
 
 ### Data analysis/information requests
 
-TBD
+Just start a new thread in the `#cm-metrics` channel to describe what information you are interested in. Some helpful questions to answer beforehand:
 
-### Custom or 3rd party tools
+- Is it a raw data request or do you want to see some visualization? Do you have an example of the visualization?
+- Is it a one-time request or do you want to monitor changes on a daily/weekly/monthly basis?
+- Do you have any deadline for it or not?
+
+### Internal or 3rd party tools
 
 TBD
 
