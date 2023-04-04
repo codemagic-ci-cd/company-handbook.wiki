@@ -47,8 +47,8 @@ That being said, it is still your responsibility to manage your inbox.
 
 Slack is used differently in different organizations. Here are some guidelines for how we use Slack at Nevercode:
 
-1. Keep **`#general`** open for company-wide announcements.
-2. **`@channel`** or **`@here`** mentions should be reserved for urgent or time-sensitive posts that require immediate attention by everyone in the channel. (Examples: changing a meeting invite URL just before a meeting, or soliciting urgent help for a service disruption, where you're not sure who is immediately available)
+1. Keep `#general` open for company-wide announcements.
+2. `@channel` or `@here` mentions should be reserved for urgent or time-sensitive posts that require immediate attention by everyone in the channel. (Examples: changing a meeting invite URL just before a meeting, or soliciting urgent help for a service disruption, where you're not sure who is immediately available)
 3. Make use of threads when responding to a post. This allows informal discussion to take place without notifications being sent to everyone in the channel on every reply.
 4. When possible, summarize multiple thoughts into a single message instead of sending multiple messages sequentially.
 
@@ -77,14 +77,11 @@ There are several cases when you might want to escalate an issue:
 
 All issue escalations should be raised in the `#cm-help` channel. When you provide the reason for the escalation, you can tag a specific `@dev-` group depending on the nature of the issue.
 
-<aside>
-❗ **Only in the case of service disruption:** if no one is replying in Slack for 30 minutes or longer, you can call the responsible persons on their mobile phone, in the following order:
-1. `@tokarev` (CTO)
-2. `@vladimir` (Senior Software Engineer)
-3. `@priit` (Senior Software Engineer)
-You can find the phone number in Slack or in BambooHR.
-
-</aside>
+> ❗ **Only in the case of service disruption:** if no one is replying in Slack for 30 minutes or longer, you can call the responsible persons on their mobile phone, in the following order:
+> 1. `@tokarev` (CTO)
+> 2. `@vladimir` (Senior Software Engineer)
+> 3. `@priit` (Senior Software Engineer)
+> You can find the phone number in Slack.
 
 ### New product features & ideas
 
@@ -98,10 +95,7 @@ Currently, we aim to handle pre-sale activities inside the Customer Engineering 
 
 Marketing requests should be raised in the `#marketing` channel.
 
-<aside>
-⚠️ We used to have a practice where the marketing team requested changes in direct messages — this should be avoided in all cases.
-
-</aside>
+> ⚠️ We used to have a practice where the marketing team requested changes in direct messages — this should be avoided in all cases.
 
 ### Data analysis/information requests
 
@@ -119,7 +113,7 @@ TBD
 
 DevRel team is relatively new. Started in 2021 Nov. 
 
-If you would like to request resources from DevRel team then please ask it in #devrel channel first. We also have our weekly meetings on Tuesday 10am Estonian time. You are welcome to join! Ask in #devrel channel to join and add your agenda item ahead of time to the meeting doc https://docs.google.com/document/d/1K9fShJvkudMAdPBSraizFQpsrsoA7DLapIsV6MDMt94/edit 
+If you would like to request resources from DevRel team then please ask it in `#devrel` channel first. We also have our weekly meetings on Tuesday 10am Estonian time. You are welcome to join! Ask in #devrel channel to join and add your agenda item ahead of time to the meeting doc https://docs.google.com/document/d/1K9fShJvkudMAdPBSraizFQpsrsoA7DLapIsV6MDMt94/edit 
 
 ## Marketing team (4 people) - Team Lead is Antonio Mimmo
 
