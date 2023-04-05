@@ -8,7 +8,7 @@ Here are the details regarding relocating to Estonia from outside the EU.
 
 ### Step 1. get D visa
 
-You will need employment agreements with the OÜ. You will need to apply for a long-term D-visa (granted for 360 days during which time they have to get the long term residence permit). I highly recommend, that once you are in Estonia, you will immediately apply for a short-term residence permit (short term = up to 5 years).
+You will need employment agreements with the Estonian company Nevercode OÜ. You will need to apply for a long-term D-visa (granted for 360 days during which time they have to get the long term residence permit). I highly recommend, that once you are in Estonia, you will immediately apply for a short-term residence permit (short term = up to 5 years).
 
 ### Step by step guide on what you need to do to get to Estonia
 
