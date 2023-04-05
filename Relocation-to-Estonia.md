@@ -10,7 +10,7 @@ Here are the details regarding relocating to Estonia from outside the EU.
 
 You will need employment agreements with the OÜ. You will need to apply for a long-term D-visa (granted for 360 days during which time they have to get the long term residence permit). I highly recommend, that once you are in Estonia, you will immediately apply for a short-term residence permit (short term = up to 5 years).
 
-## Step by step guide on what you need to do to get to Estonia
+### Step by step guide on what you need to do to get to Estonia
 
 1. Apply for the long-term D-visa:
 - e.g. in India [https://visa.vfsglobal.com/ind/en/est/apply-visa](https://visa.vfsglobal.com/ind/en/est/apply-visa)
@@ -30,7 +30,7 @@ välismaalase 1 digitaalne värvifoto; koopia välismaalase reisidokumendi isiku
 1. Wait for 30-90 days for the visa
 2. Welcome to Estonia
 
-## List of documents you may need to apply for the visa (this may not be applicable for all countries)
+### List of documents you may need to apply for the visa (this may not be applicable for all countries)
 
 - valid passport
 - filled and signed application (both). They can prefill it ([https://vm.ee/en/visa-application-forms](https://vm.ee/en/visa-application-forms))
@@ -43,7 +43,7 @@ välismaalase 1 digitaalne värvifoto; koopia välismaalase reisidokumendi isiku
 - Original payslips (maybe e.g. in Angola it is necessary))
 - Bank statement for the past 3 months proving he has sufficient funds to stay in Estonia (maybe e.g. in Angola it is necessary))
 
-## Once You are in Estonia:
+### Once You are in Estonia:
 
 1. We can help **with the residence permit** [https://www2.politsei.ee/en/teenused/residence-permit/tahtajaline-elamisluba/tootamiseks/](https://www2.politsei.ee/en/teenused/residence-permit/tahtajaline-elamisluba/tootamiseks/)
 2. We can help with setting up Estonian bank account (costs about 200€ before they have the residence permit, free after that). 
@@ -51,7 +51,7 @@ välismaalase 1 digitaalne värvifoto; koopia välismaalase reisidokumendi isiku
 4. Check-in regularly to make sure they have everything under control.
 5. We can help you with the income tax return in March. **YOU NEED TO ASK FOR HELP**
 
-## Useful links:
+### Useful links:
 
 - [[Relocation guide](https://www.workinestonia.com//wp-content/uploads/2019/01/relocation-guide.pdf)](https://www.workinestonia.com//wp-content/uploads/2019/01/relocation-guide.pdf) from work in Estonia
 - [[Free consultations](https://workinestonia.com/internationalhouse/)](https://workinestonia.com/internationalhouse/) from the International House in Estonia
