@@ -14,5 +14,7 @@ Background checks are done after job offer has been accepted by candidate
 Candidate cannot start work before background check is completed. 
 Each country has different time to complete background check for example Ghana is 15 days.
 
+It costs £32 per check per person with pay as you go plan. For criminal record it costs £55 in Ghana and Nigeria for example. ID check costs £10
+
 
 
