@@ -64,16 +64,7 @@ Akadeemia 3, Tartu 51003, Estonia
 
 **for team leads**
 
-🇪🇺 for EU
-
-Contact details to order new laptops:
-
-- [[taivo@valgeklaar.ee](mailto:taivo@valgeklaar.ee)](mailto:taivo@valgeklaar.ee) (Taivo)
-
-Contact details to sell old laptops:
-
-- [[markus.veimann@upgreat.ee](mailto:markus.veimann@upgreat.ee)](mailto:markus.veimann@upgreat.ee) (Markus)
-- [[sander.lakiza@upgreat.ee](mailto:sander.lakiza@upgreat.ee)](mailto:sander.lakiza@upgreat.ee) (Sander)
+ordering and selling back laptop sin EU info in notion here: https://www.notion.so/nevercode/Buying-Selling-Mac-computers-5fe88a4cb755476d9a57c10b1b563058?pvs=4 
 
 When returning laptops. All old laptops should be signed out from Apple ID (otherwise they can’t accept it) and all information should be erased.
 
