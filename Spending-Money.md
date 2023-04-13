@@ -62,7 +62,22 @@ Akadeemia 3, Tartu 51003, Estonia
 
 **we typically upgrade laptops every 3 years**. In order to upgrade the computer go through the exact same procedure again. Only difference is that this time you need to send the computer back to where you got it from. 
 
-We recommend you use UPS and ask your team lead for the address. We will need to provide you with the return tag, which you will need to print out and stick on a box so the UPS delivery guy can deliver it to the leasing company. 
+**for team leads**
+
+🇪🇺 for EU
+
+Contact details to order new laptops:
+
+- [[taivo@valgeklaar.ee](mailto:taivo@valgeklaar.ee)](mailto:taivo@valgeklaar.ee) (Taivo)
+
+Contact details to sell old laptops:
+
+- [[markus.veimann@upgreat.ee](mailto:markus.veimann@upgreat.ee)](mailto:markus.veimann@upgreat.ee) (Markus)
+- [[sander.lakiza@upgreat.ee](mailto:sander.lakiza@upgreat.ee)](mailto:sander.lakiza@upgreat.ee) (Sander)
+
+When returning laptops. All old laptops should be signed out from Apple ID (otherwise they can’t accept it) and all information should be erased.
+
+We recommend you use UPS and ask your team lead for the address to return it. We will need to provide you with the return tag, which you will need to print out and stick on a box so the UPS delivery guy can deliver it to the leasing company. 
 
 While you are returning your current computer (or buying it out if you prefer) you can already place order for the new one. 
 
