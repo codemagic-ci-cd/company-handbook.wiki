@@ -41,5 +41,6 @@ We use UPS and contact person is in our Notion here: https://www.notion.so/never
 2. Check that we have the UPS plastic envelopes to put on packages. they look like this: https://et.bestenpack.com/customized-packing-list-envelope/57657913.html. If you're missing them ask Kristiina if they have some in CXO room under printer or request more from UPS contact. 
 3. Check that you have envelopes or packages necessary to put your contents in. If missing go buy them e.g. from mail office or Pakendikeskus.
 4. UPS contact will send you labels and if sending outside of EU toll sheets as well
-5. Print the sheets and put them in the UPS see through envelopes with glue on one side and put them on the package and seal them
+5. Print the sheets and put them in the UPS see through envelopes with glue on one side and put them on the package and seal them. 
+*PRO TIP* when printing set scale 60% and it fits nicer in the envelope. 
 6. Make sure to be present when delivery guy arrives if you will not be present then ask someone to give the guy the right packages on arrival. 
