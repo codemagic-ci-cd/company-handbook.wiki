@@ -15,21 +15,21 @@ You need to provide information about post address and also contents and it's pr
 
 ## contents information required
 
-contents of the package:
-item description: 
-quantity:
-price per quantity:
-who will pay for toll (applicable when shipping outside EU)?
+* contents of the package:
+* item description: 
+* quantity:
+* price per quantity:
+* who will pay for toll (applicable when shipping outside EU)?
 
 **Prop tip**
 
 I suggest you put all this information to excel sheet when making multiple deliveries
 
 ### FAQ
-how to price the items? 
-stickers can put 1 cent per sticker
-shirts can put $1 per shirt
-hoodies etc. use your best judgment if you're not sure ask in Slack
+* how to price the items? 
+* stickers can put 1 cent per sticker
+* shirts can put  per shirt
+* hoodies etc. use your best judgment if you're not sure ask in Slack
 
 ## Pack items and order delivery 
 
