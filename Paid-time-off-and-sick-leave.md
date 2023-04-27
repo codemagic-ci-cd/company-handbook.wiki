@@ -20,7 +20,7 @@ Vacation days reserve is available here: https://docs.google.com/spreadsheets/d/
 
 # Making a Time off request
 
-Each team has their own vacations calendar that uses the format (teamname)teamvacations@nevercode.io for example devteamvacations@nevercode.io or marketingteamvacations@nevercode.io. All requests for time off should be made by sending a calendar invite to this calendar and marking the days you want to take off. These days that you put there are considered days counted towards your PTO days used. 
+Each team has their own vacations calendar. All requests for time off should be made by sending a calendar invite to this calendar and marking the days you want to take off. These days that you put there are considered days counted towards your PTO days used. 
 
 When making a time off request make sure this information is in the title:
 1. What type of vacation is it? Paid time off (PTO) or study leave? Non paid time off? This is necessary for accounting purposes and legally required in Estonia
