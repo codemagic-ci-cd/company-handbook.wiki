@@ -47,6 +47,8 @@ Don't look at Slack and don't look at emails
 
 Public holidays do not count towards PTO. This means if you request time off do not request it for weekend. for 1 week from Monday to Monday (returning to work on next Monday) then you use 5 PTO days. If on the other hand there was a public holiday on Friday you will have used 4 PTO days instead because public holidays do not count towards PTO. You should still request for PTO by stating the time you will go on vacation and time time you will return to work. We will calculate the days you have remaining.
 
+PTO balance is available here: https://docs.google.com/spreadsheets/d/1XxddloqL69crLVeCVS2Xwya32rtNOU6DHCr2lPHrBHE/edit?usp=sharing
+
 ## Carrying over PTO days from one year to another
 
 Your PTO day balance at the end of the year will be carried over to the next year. However, you cannot carry over your PTO balance twice. This means you cannot start the year with over 29 days of PTO.
