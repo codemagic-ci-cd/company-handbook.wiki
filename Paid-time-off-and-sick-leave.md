@@ -61,7 +61,7 @@ Your PTO day balance at the end of the year will be carried over to the next yea
 4. If you use Calendly, make sure you marked your time off as `Unavailable`.
 5. It may be useful to share your planned time off as an **FYI** on your team's Slack channel(s); especially if you lead a team.
 
-# Sick leave
+# Study leave
 
 Study leave is available for matriculated students in higher education (excluding post doctors) taking exams and is available up to 14 days per year in addition to your average PTO days. 
 
