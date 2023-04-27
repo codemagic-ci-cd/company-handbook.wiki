@@ -6,12 +6,12 @@ You need to provide information about post address and also contents and it's pr
 
 ## Postal address information required:
 
-Street address:
-city:
-postcode:
-country:
-phone number:
-recipient full name: 
+* Street address:
+* city:
+* postcode:
+* country:
+* phone number:
+* recipient full name: 
 
 ## contents information required
 
