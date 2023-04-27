@@ -20,11 +20,21 @@ Vacation days reserve is available here: https://docs.google.com/spreadsheets/d/
 
 # Making a Time off request
 
-Each team has their own vacations calendar. All requests for time off should be made by sending a calendar invite to this calendar and marking the days you want to take off. These days that you put there are considered days counted towards your PTO days used. 
+Each team has their own vacations calendar. All requests for time off should be made by sending a calendar invite to this calendar and marking the days you want to take time off. These days that you put there are considered days counted towards your PTO days used so don't put public holidays as PTO days. Ask your team lead how to use your vacation calendar. 
+
+Some teams prefer team leads to manage these vacation calendar. In this case Team leads need to consider that for Estonian employees we need to be able to demonstrate that the person that is on PTO actually requested it for the period they are on PTO. This is required by law. Otherwise we accumulate a debt on balance sheet that is required to pay out on leave since officially we have no proof that the person took out PTO. 
+
+Personally Martin recommends team members to request vacation themselves in the team vacation calendar and team lead will review it. This way 
+
+1. The person sees who else has leave while requesting time off. 
+2. It is easy to show that the person requested leave for the period for auditing purpose.
+3. Accounting does not need to double check every request made since the individual who is going on vacation is the one sent that sent the request in vacation calendar. Otherwise we need proof that this person actually made the request for the type of leave for the period. 
 
 When making a time off request make sure this information is in the title:
 1. What type of vacation is it? Paid time off (PTO) or study leave? Non paid time off? This is necessary for accounting purposes and legally required in Estonia
-2. Your full name 
+2. Your full name
+3. include your team vacation group email in the guests on the event
+4. mark this event as event and not as out of office otherwise there will be formatting issues and difficult to read the calendar. 
 
 e.g. title of event is PTO Martin Jeret
 
