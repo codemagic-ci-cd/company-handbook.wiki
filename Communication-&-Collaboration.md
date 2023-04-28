@@ -121,7 +121,7 @@ Marketing requests can be raised in #marketing channel and also on marketing mee
 
 ## Open Source Engineering team (7 people) - Team Lead is Helina Ariva
 
-Open Source Engineering team 
+The Open Source Engineering team’s main responsibility is to carry out the work described in the contracts Nevercode has with Google for issue triage and bug fixing. Team members have occasionally collaborated with other teams by writing articles for the Codemagic blog or representing the company by giving talks at conferences. The best way to request resources for something like that is to put the idea forward at CFM. 
 
 ## Customer Engineering team (7 people) - Team Lead is Kevin Suhajda
 
