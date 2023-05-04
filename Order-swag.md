@@ -6,7 +6,9 @@ We use stickermule for small orders for example if you want to send stickers to 
 
 [https://www.stickermule.com/support/can-i-print-on-the-front-and-the-back-of-the-t-shirt](https://www.stickermule.com/support/can-i-print-on-the-front-and-the-back-of-the-t-shirt)
 
-If you want small order of shirts then you need to find a supplier that can do it. You should first order a sample to test with and update this guideline if you find a good supplier. For payment you can ask team lead for card or pay yourself and ask for reimbursement. 
+If you want small order of shirts then you need to find a supplier that can do it. You should first order a sample to test with and update this guideline if you find a good supplier. For payment you can ask team lead for card or pay yourself and ask for reimbursement.
+
+For the ANZ region, we have used [Das T-Shirt](https://www.dastshirtautomat.com.au/) a couple of times for small orders (5) t-shirts, they do front+back, ask @maks for login details. 
 
 login credentials: 1password, marketing vault
 
