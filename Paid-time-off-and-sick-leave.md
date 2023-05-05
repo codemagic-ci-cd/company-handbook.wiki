@@ -13,14 +13,18 @@ Paid time off (*PTO*) is in addition to any [official public holidays](https://
 - Please coordinate with your Team Lead before taking time off, especially during popular or official holidays, so that we can ensure business continuity.
 - As a guideline, you should inform your Team Lead of your planned *PTO* at least a week ahead
 - Your Team Lead will look over the request and approve it (if it is suitable for the team).
-    - If you are employed via Remote or Deel please use their respective platforms to request for time off.
+    - If you are employed via Remote or Deel please use their respective platforms to request for time off. (still complete making request section as well below this part!)
 - You don't need to worry about taking time off to go to the gym, take a nap, go grocery shopping, do household chores, help someone, take care of a loved one, etc. If you have urgent tasks, but something comes up or takes longer than expected, just ensure the rest of the team knows (check out your Team's handbook for more information if applicable).
 
 Vacation days reserve is available here: https://docs.google.com/spreadsheets/d/1XxddloqL69crLVeCVS2Xwya32rtNOU6DHCr2lPHrBHE/edit?usp=sharing
 
 # Making a Time off request
 
-Each team has their own vacations calendar. All requests for time off should be made by sending a calendar invite to this calendar and marking the days you want to take time off. These days that you put there are considered days counted towards your PTO days used so don't put public holidays as PTO days. Ask your team lead how to use your vacation calendar. 
+Each team has their own vacations calendar. All requests for time off should be made by sending a calendar invite to this calendar and marking the days you want to take time off. 
+
+>Those employed through Remote and Deel need to still put their vacation in the team calendar. Only difference is that Remote or Deel will >calculate your PTO days not the company. That said in your team it is important to communicate and mark yourself on vacation in team >calendar, so continue reading!
+
+The days that you put as PTO in the vacation calendars are considered days counted towards your PTO days used so don't put public holidays as PTO days. Ask your team lead how to use your vacation calendar. 
 
 Some teams prefer team leads to manage these vacation calendar. In this case Team leads need to consider that for Estonian employees we need to be able to demonstrate that the person that is on PTO actually requested it for the period they are on PTO. This is required by law. Otherwise we accumulate a debt on balance sheet that is required to pay out on leave since officially we have no proof that the person took out PTO. 
 
@@ -48,9 +52,6 @@ Mark yourself out of office in gmail settings and set an out of office email whi
 >
 >Cheers,
 >Martin Jeret
-
-
-
 
 # While on vacation
 Don't look at Slack and don't look at emails
