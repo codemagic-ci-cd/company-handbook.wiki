@@ -40,6 +40,18 @@ e.g. title of event is PTO Martin Jeret
 
 Mark yourself out of office in gmail settings and set an out of office email which includes the dates you are away and who to contact if you're away and not replying to emails
 
+>Hi, 
+>
+>Thank you for your email. I'm on vacation and back on 27 March. I will not be checking my email regularly. For urgent matters please contact >our CTO 
+>Mikhail Tokarev - email@domain.com for marketing/partnerships - Antonio Mimmo email@domain.com for sales related queries 
+>please reach out to email@domain.com.
+>
+>Cheers,
+>Martin Jeret
+
+
+
+
 # While on vacation
 Don't look at Slack and don't look at emails
 
@@ -82,3 +94,8 @@ This time does not count toward your PTO.
 If you lost a family member, close relative or a child you need to take some time off. Whether it is to plan for the funeral or recover emotionally and mentally. Please talk to your Team Lead when you need to take time off and during your time off please let us know every now and then how you are doing.
 
 We can accommodate up to 2 weeks of paid time off. Anything longer than that needs to be agreed on separately and you may need to use your PTO days.
+***
+
+***
+
+***
