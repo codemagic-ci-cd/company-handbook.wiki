@@ -1,7 +1,5 @@
 Great teams have critical thinking and can explain cause and effect of their efforts
 
-Great teams have people that stay for a long time
-
 # Marketing team
 
 - responsible for customer acquisition, which means attracting new users to use and pay for our product.
