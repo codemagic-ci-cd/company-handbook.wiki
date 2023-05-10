@@ -1,5 +1,3 @@
-# Teams and responsibilities
-
 Great teams have critical thinking and can explain cause and effect of their efforts
 
 Great teams have people that stay for a long time
