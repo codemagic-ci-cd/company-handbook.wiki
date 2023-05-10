@@ -4,6 +4,8 @@ It is important to take time off to recharge batteries and refresh your mind so 
 
 Everyone gets 29 days of paid time off in a year. You earn these holidays progressively as you work in the company. That being said if you want to go on holiday without having the required PTO days in your reserve talk to your team lead and see if it would still be possible!
 
+PTO specifically in our company context is in other words the number of vacation days in your balance and when requesting for PTO or marking PTO in calendars all team leads should understand that we need to distinguish which requests go towards this PTO balance and which are time off which is part of some other policy e.g. holidays, sick leave, bereavement.
+
 # A Codemagic Team Members Guide to Time Off
 
 Paid time off (*PTO*) is in addition to any [official public holidays](https://www.officeholidays.com/countries) that apply to the country where you live. Here’s how to get started with taking paid time off (**this applies for ALL team members, including Estonia,** except for people employed via Deel or Remote)
