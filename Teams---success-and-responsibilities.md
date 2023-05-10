@@ -65,4 +65,4 @@ DevRel team is newest team and information about this team can change. This info
 **Customer engineering team is successful when**
 
 - new high value customers per month metric is growing
-- HA retention is improving
+- Users are able to self service themselves without asking support for help
