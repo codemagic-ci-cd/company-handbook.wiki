@@ -14,9 +14,9 @@ This means we identify very specific features that indicate professional use and
 
 a) Collaboration features are a good indicator of professional use (single developer vs development team).
 
-b) requesting for invoice or wire transfer indicates that the company cannot simply use a credit card and has some finance department and qualifies for an enterprise plan.
+b) Requesting for invoice or wire transfer indicates that the company cannot simply use a credit card and has some finance department and qualifies for an enterprise plan.
 
-c) we moved scheduled builds and code signing identities from paid version (teams feature) to the freemium version (personal account) because it is not a good indicator of a team and many individual developers use these features and therefore stay with us for longer because of it.
+c) We moved scheduled builds and code signing identities from paid version (teams feature) to the freemium version (personal account) because it is not a good indicator of a team and many individual developers use these features and therefore stay with us for longer because of it.
 
 ## Transparent and easy to understand
 
