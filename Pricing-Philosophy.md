@@ -1,5 +1,3 @@
-# Pricing philosophy
-
 This document contains information about Codemagic pricing philosophy to educate and make conversations about pricing more productive. 
 
 What are some values and principles of our pricing philosophy?
