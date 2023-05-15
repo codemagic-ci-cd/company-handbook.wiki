@@ -1,8 +1,10 @@
 This document has information about how to order swag. 
 
-For events we have used an agency talk to Marketing team. 
+For events we have used an agency called Tenandone or feiss in Estonia. talk to Marketing team. 
 
 We use stickermule for small orders for example if you want to send stickers to a meetup. For t-shirt we don’t have a good supplier just yet that can do small orders. Stickermule has issue that it doesn’t do front and back print, need to pick one. the agency we use for events just does big orders. 
+
+Maks recommends for ANZ region use some local supplier. 
 
 [https://www.stickermule.com/support/can-i-print-on-the-front-and-the-back-of-the-t-shirt](https://www.stickermule.com/support/can-i-print-on-the-front-and-the-back-of-the-t-shirt)
 
