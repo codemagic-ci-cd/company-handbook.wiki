@@ -30,16 +30,16 @@ DevRel team is newest team and information about this team can change. This info
 
 # Product team
 
-**product team responsibilities**
+**Product team responsibilities**
 
 - Product + dev team responsibility is maintaining and shipping product roadmap
 - Maintain gross margin as agreed with CEO
 
 **Product team success**
 
-- new HA/week goes up (new product market fits)
-- new features are being adopted by users
-- product uptime is good and we meet our SLAs with Enterprise customers
+- New HA/week goes up (new product market fits)
+- New features are being adopted by users
+- Product uptime is good and we meet our SLAs with Enterprise customers
 
 # Open Source Engineering
 
@@ -51,11 +51,11 @@ DevRel team is newest team and information about this team can change. This info
 **Open Source Engineering team success**
 
 - Show initiative in finding new ways to contribute and get more responsibility from Google team on existing projects and new projects
-- Public praise from Google side
+- Public praise from Google's side
 
 # Customer Engineering
 
-**Customer engineering team is responsibilities**
+**Customer engineering team responsibilities**
 
 - Be responsible for helping customers who are interested to use our product
 - Help users who are struggling to use our product
@@ -64,5 +64,5 @@ DevRel team is newest team and information about this team can change. This info
 
 **Customer engineering team is successful when**
 
-- new high value customers per month metric is growing
-- Users are able to self service themselves without asking support for help
+- New high-value customers per month metric is growing
+- Users are able to self-service themselves without asking support for help
