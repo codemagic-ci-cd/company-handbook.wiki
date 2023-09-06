@@ -131,7 +131,7 @@ What products you should make a good case for buying
 
 # Buying products and requesting quotes
 
-##requesting quote
+## requesting quote
 
 when you are requesting quote (and invoice) for something e.g. swag then please use the following company details:
 
