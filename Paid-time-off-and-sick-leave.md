@@ -20,6 +20,13 @@ Paid time off (*PTO*) is in addition to any [official public holidays](https://
 
 Vacation days reserve is available here: https://docs.google.com/spreadsheets/d/1XxddloqL69crLVeCVS2Xwya32rtNOU6DHCr2lPHrBHE/edit?usp=sharing
 
+## Teams vacation calendars
+
+1. product + dev team https://calendar.google.com/calendar/u/0?cid=Y181ODgzMjExZDAyMDM2ZGI2MjcyMTQxMjVlM2YzODIzOGU2MzBkNWU4OWNiZTdmZWViYTNhNDA4ZTVhMWJkYTkwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+2. Martin https://calendar.google.com/calendar/u/0?cid=Z3JlZW5ob3VzZWNpLmNvbV8wOTI3bXJjcGs5ODBjbXYybm5wa201YmU1a0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t
+3. Customer Engineering https://calendar.google.com/calendar/u/0?cid=Y183Yjg1YTIwOTQyYzY1ZDhlZTlmMWNiNDA0NDZiYWIzODQ2ZWJiM2ZiOWNkZDk5YTEzZjVkZjA3ZDYyNmQ2NzkyQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+4. Open Source Engineering https://calendar.google.com/calendar/u/0?cid=Y183OGRjNjZlYTRlYjMzOWI0NDYwYTRhZjI3NjRjM2M0YTEzZTI5MjliNDM3ZjhiYWZmYmU1M2Q2YmRjZTJjNWI1QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+
 # Making a Time off request
 
 Each team has their own vacations calendar. All requests for time off should be made by sending a calendar invite to this calendar and marking the days you want to take time off. 
