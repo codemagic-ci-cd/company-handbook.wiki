@@ -130,6 +130,7 @@ What products you should make a good case for buying
 1. new collaboration products that require other teams to change their processes
 
 # Buying products and requesting quotes
+this section is about requesting quotes and invoices from international companies 
 
 ## requesting quote
 
@@ -158,3 +159,7 @@ if you're transacting with an EU country it is likely that you will have a 0% VA
 When transacting outside of EU then quotes and invoices should also be 0 rated because Estonian company is not registered for VAT in any other country than Estonia and therefore when buying something from UK or US for example there is a good change it should be 0 rated. Not all business understand or are willing to negotiate over this, especially local businesses because they may not have an accounting team or this is not how they do business and that's fine. Just consider the tax in this case as an added cost that we will not be getting back. But it's good practice to explain to them that you are buying as a business and they are exporting goods/services, which is 0 rated VAT/Sales/GST or simiar tax. 
 
 If you're not sure ask accounting or operations. 
+
+## physical products
+
+if you're buying physical products then please bear in mind that these may go through customs if you're bringing them from outside of EU to inside of EU. The cost of customs is 20% of the value + shipping cost of the goods you purchased and you need to present the quote to customs. Accounting or management board member can fill in the customs forms or if you're using some shipping service that does customs forms they can may be able to do it as well, but please be careful with large orders ($10k+) and consult with operations or accounting first. 
