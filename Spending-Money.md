@@ -129,4 +129,32 @@ If you're a team lead consider creating a new virtual card for one-off payments 
 What products you should make a good case for buying
 1. new collaboration products that require other teams to change their processes
 
+# Buying products and requesting quotes
 
+##requesting quote
+
+when you are requesting quote (and invoice) for something e.g. swag then please use the following company details:
+
+
+company name: Nevercode OÜ
+
+registration code: 12879240
+
+VAT: EE101807487
+
+Address: Akadeemia 3, Tartu 51003, Estonia
+
+
+## currencies and international transactions
+
+Regardless of the currency or country you are working with always ask for invoices or quotes to Estonian company Nevercode OÜ in the section above. We have the ability to pay internationally and have not yet encountered issues where we are unable to pay our vendors. 
+
+## taxes
+
+Rule of thumb is that if you are buying goods or services in the country where you are operating in - specifically in Estonia then the vendor will add VAT on the invoice, which we can later use to offset other taxes. In other words you get VAT back if it is added to a business invoice. 
+
+if you're transacting with an EU country it is likely that you will have a 0% VAT invoice because in the EU transactions between member states are 0 VAT. There are may be some exceptions to this rule e.g. Polish conference tickets for some reason, but in general it should most likely always be the case that VAT is 0 rated when transacting with EU member states. If you're not sure ask our accountant. 
+
+When transacting outside of EU then quotes and invoices should also be 0 rated because Estonian company is not registered for VAT in any other country than Estonia and therefore when buying something from UK or US for example there is a good change it should be 0 rated. Not all business understand or are willing to negotiate over this, especially local businesses because they may not have an accounting team or this is not how they do business and that's fine. Just consider the tax in this case as an added cost that we will not be getting back. But it's good practice to explain to them that you are buying as a business and they are exporting goods/services, which is 0 rated VAT/Sales/GST or simiar tax. 
+
+If you're not sure ask accounting or operations. 
