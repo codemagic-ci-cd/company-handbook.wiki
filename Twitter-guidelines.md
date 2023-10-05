@@ -5,7 +5,7 @@ Feel free to add more items to this list, but let's discuss them first during ou
 Don't worry too much when posting on Twitter :) it's not a mission critical place where every spelling error or bad joke will cost us. It's okay to make mistakes, but important to take feedback and learn. 
 
 
-1. Who owns Twitter? Developer Relations team
+~~1. Who owns Twitter? Developer Relations team~~
 2. Slack and GitHub discussions has mostly people that use our product, Twitter not necessarily. Pro tip: don't copy paste product announcements to Twitter. 
 3. One idea could be that you assume that the person who follows us is not that familiar with our product, but is aware of our brand. 
 4. Twitter is not a place where Codemagic gets new customers. 
