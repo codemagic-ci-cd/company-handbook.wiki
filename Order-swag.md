@@ -1,23 +1,25 @@
 This document has information about how to order swag. 
 
-For events we have used an agency called Tenandone or feiss in Estonia. talk to Marketing team. 
+For events, we have used an agency called Tenandone or Feiss in Estonia. Neither are good and require about 6 weeks' notice. The best quality we have had recently is with a company called quack.es from Logrono Spain during the NSSpain conference. 
 
-We use stickermule for small orders for example if you want to send stickers to a meetup. For t-shirt we don’t have a good supplier just yet that can do small orders. Stickermule has issue that it doesn’t do front and back print, need to pick one. the agency we use for events just does big orders. 
+If you order shirts, then go for the best quality print - DTG (direct to garment). Otherwise, you will get a shirt that feels like there is a large sticker on the back that is both uncomfortable and makes you sweat easily. Moreover, if there is a large sticker on the back, it comes off easily during wash. 
 
-Maks recommends for ANZ region use some local supplier. 
+We use Stickermule for small orders, for example, if you want to send stickers to a meetup. For T-shirts, we don’t have a good supplier just yet that can do small orders. Stickermule has an issue in that it doesn’t do front and back print. We would have needed to pick one. The agency we use for events does big orders. 
+
+Maks recommends that ANZ region use some local suppliers. 
 
 [https://www.stickermule.com/support/can-i-print-on-the-front-and-the-back-of-the-t-shirt](https://www.stickermule.com/support/can-i-print-on-the-front-and-the-back-of-the-t-shirt)
 
-If you want small order of shirts then you need to find a supplier that can do it. You should first order a sample to test with and update this guideline if you find a good supplier. For payment you can ask team lead for card or pay yourself and ask for reimbursement.
+If you want a small order of shirts, then you need to find a supplier that can do it. You should first order a sample to test with and update this guideline if you find a good supplier. For payment, you can ask the team lead for a card or pay yourself and ask for a reimbursement.
 
-For the ANZ region, we have used [Das T-Shirt](https://www.dastshirtautomat.com.au/) a couple of times for small orders (5) t-shirts, they do front+back, ask @maks for login details. 
+For the ANZ region, we have used [Das T-Shirt](https://www.dastshirtautomat.com.au/) a couple of times for small orders (5) t-shirts; they do front+back; ask @maks for login details. 
 
 login credentials: 1password, marketing vault
 
-sticker files: 
+Sticker files: 
 
 [sticker - Google Drive](https://drive.google.com/drive/u/0/folders/1UlMzlvexMFX4lDgddyNq9OVuaI0Uz4D3)
 
-Comics t-shirt design (can’t do through stickermule)
+Comics t-shirt design (can’t do through sticker mule)
 
 [comics-prints - Google Drive](https://drive.google.com/drive/u/0/folders/1JEhJ0CKzmznD7aLvogKRVGAx5pI2NvTf)
