@@ -26,4 +26,4 @@ Comics t-shirt design (can’t do through sticker mule)
 
 Roll-up banner - we haven't ordered a new one in a while; you'll need to figure it out yourself
 
-[Roll-up banner - Google Drive] (https://drive.google.com/drive/u/0/folders/1pzOqcDabSzs6C7sooJ7T_DzXdeQE6msT)
+[Roll-up banner - Google Drive](https://drive.google.com/drive/u/0/folders/1pzOqcDabSzs6C7sooJ7T_DzXdeQE6msT)
