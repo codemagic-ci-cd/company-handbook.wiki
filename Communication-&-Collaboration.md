@@ -115,10 +115,6 @@ DevRel team is relatively new. Started in 2021 Nov.
 
 If you would like to request resources from DevRel team then please ask it in `#devrel` channel first. We also have our weekly meetings on Tuesday 10am Estonian time. You are welcome to join! Ask in #devrel channel to join and add your agenda item ahead of time to the meeting doc https://docs.google.com/document/d/1K9fShJvkudMAdPBSraizFQpsrsoA7DLapIsV6MDMt94/edit 
 
-## Marketing team (4 people) - Team Lead is Antonio Mimmo
-
-Marketing requests can be raised in #marketing channel and also on marketing meetings, which take place Tuesday after DevRel meeting 11am Estonian time.  meeting doc: https://docs.google.com/document/d/1fJ_f2GRvDn1tF1GFETJmz87ojZ9pepP0JtJc4dicJzc/edit. Add your name and request to the document for the marketing team to discuss. 
-
 ## Open Source Engineering team (7 people) - Team Lead is Helina Ariva
 
 The Open Source Engineering team’s main responsibility is to carry out the work described in the contracts Nevercode has with Google for issue triage and bug fixing. Team members have occasionally collaborated with other teams by writing articles for the Codemagic blog or representing the company by giving talks at conferences. The best way to request resources for something like that is to put the idea forward at CFM. 
