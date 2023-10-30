@@ -28,7 +28,7 @@ I suggest you put all this information to excel sheet when making multiple deliv
 ### FAQ
 * how to price the items? 
 * stickers can put 1 cent per sticker
-* shirts can put  per shirt
+* shirts can put 1 dollar per shirt
 * hoodies etc. use your best judgment if you're not sure ask in Slack
 
 ## Pack items and order delivery 
