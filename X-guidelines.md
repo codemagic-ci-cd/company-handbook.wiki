@@ -7,7 +7,7 @@ Don't worry too much when posting on X :) it's not a mission critical place wher
 
 ~~1. Who owns X? Developer Relations team~~
 
-2. Slack and GitHub discussions has mostly people that use our product, X not necessarily. Pro tip: don't copy paste product announcements to Twitter. 
+2. Slack and GitHub discussions has mostly people that use our product, X not necessarily. Pro tip: don't copy paste product announcements to X. 
 3. One idea could be that you assume that the person who follows us is not that familiar with our product, but is aware of our brand. 
 4. X is not a place where Codemagic gets new customers. 
 5. We have not defined what X is for, but some people in our team seem to care about keeping X alive and some people in the community engage with Codemagic on X so it definitely has some value.
