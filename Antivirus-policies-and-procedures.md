@@ -1,7 +1,7 @@
 Codemagic employees use Mac computers as their workstations and rely on Mac builtin security features including, but not limited to 
 
-* Antivirus - XProtect
-* Antimalware - Malware Removal Tool 
+* XProtect - Antivirus
+* Malware Removal Tool - Antimalware 
 * Gatekeeper - Verifying software integrity
 * System Integrity Protection - Application access control management
 * Keychain - Sensitive data protection and access control
