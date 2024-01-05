@@ -51,6 +51,10 @@ välismaalase 1 digitaalne värvifoto; koopia välismaalase reisidokumendi isiku
 4. Check-in regularly to make sure they have everything under control.
 5. We can help you with the income tax return in March. **YOU NEED TO ASK FOR HELP**
 
+### Support for first weeks in Estonia
+
+The company can cover accommodation up to €1000 when arriving to Estonia and looking for permanent residence. 
+
 ### Useful links:
 
 - [[Relocation guide](https://www.workinestonia.com//wp-content/uploads/2019/01/relocation-guide.pdf)](https://www.workinestonia.com//wp-content/uploads/2019/01/relocation-guide.pdf) from work in Estonia
