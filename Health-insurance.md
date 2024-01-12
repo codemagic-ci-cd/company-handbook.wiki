@@ -8,6 +8,11 @@ This means if you go to book a time at a private clinic or paid service in Eston
 
 # For People working abroad 
 
-If you buy premium health insurance with similar benefits as, say, alan.com or what we use in Estonia - https://terviselahendus.ee/en you can reimburse the cost of your health insurance by asking our COO Aleksis and he will assist you further. You can reach him in Slack 
+The company can offer you Safetywing premium health insurance which has worldwide coverage (excluding the US)
+We cover in-patient, outpatient, dental, vision, screening & vaccines, wellness, and maternity (20% co-insurance). 
 
-If don't have a premium health insurance, but would like one same thing applies - ask Aleksis :) 
+If you buy premium health insurance with similar benefits as Safety Wing premium or alan.com or what we use in Estonia - https://terviselahendus.ee/en you can reimburse the cost of your health insurance by asking our COO Aleksis and he will assist you further. 
+
+You can reach him in Slack 
+
+If don't have premium health insurance, but would like one. Please ask Aleksis :) 
