@@ -87,9 +87,18 @@ All issue escalations should be raised in the `#cm-help` channel. When you provi
 
 Please post your idea in the `#cm-ideas` channel. Thank you! 🙌
 
+### Sales Team (4 people) Team lead is Martin Jeret
+
+Sales will be successful in 2024 if they can generate interest in Codemagic products through sales activities and create sales opportunities from that interest
+
+We generate interest primarily by building relationships - contacting potential customers and attending events. 
+
+Sales opportunities are those people/teams who are interested in Codemagic and we have had a call with them and can explain why they want to use us now. 
+
+
 ### Pre-sale & sales activity
 
-Currently, we aim to handle pre-sale activities inside the Customer Engineering team. If for some reason you need to involve the Product team, it should be agreed with the CTO first. Use the `#sales` channel or CFM meeting to share the sales opportunity and the problem you need help with.
+Currently, we aim to handle pre-sale activities inside the Customer Engineering team. If for some reason you need to involve the Product team, it should be agreed with the CTO first. Use the `#sales-discussion` channel or CFM meeting to share the sales opportunity and the problem you need help with.
 
 ### Marketing requests
 
@@ -109,11 +118,11 @@ Just start a new thread in the `#cm-metrics` channel to describe what informatio
 
 TBD
 
-## Open Source Engineering team (7 people) - Team Lead is Helina Ariva
+## Open Source Engineering team (5 people) - Team Lead is Darshan Kawar
 
 The Open Source Engineering team’s main responsibility is to carry out the work described in the contracts Nevercode has with Google for issue triage and bug fixing. Team members have occasionally collaborated with other teams by writing articles for the Codemagic blog or representing the company by giving talks at conferences. The best way to request resources for something like that is to put the idea forward at CFM. 
 
-## Customer Engineering team (7 people) - Team Lead is Kevin Suhajda
+## Customer Engineering team (3 people) - Team Lead is Nihal Agazade
 
 The Customer Engineering team takes care of customer support, sales and acquisition.
 
