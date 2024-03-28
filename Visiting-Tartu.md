@@ -34,7 +34,7 @@ Our office is located at Mobi Space, which is a co-working space in Tartu near t
 
 Most places are within walking distance. No need to use public transport or taxi. If you’re still interested the taxi app you should use is [https://bolt.eu/en-ee/](https://bolt.eu/en-ee/) in Tartu. 
 
-You can rent a car as well if you want with CityBee application. For longer periods Citybee is also good or consider Elmo rent
+You can rent a car as well if you want with Bolt Drive or with CityBee application.
 
 ## What to explore
 
