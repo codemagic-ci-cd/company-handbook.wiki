@@ -38,7 +38,9 @@ You can rent a car as well if you want with Bolt Drive or with CityBee applicati
 
 ## What to explore
 
-I personally like to walk along the river from the market towards the beach and sunday has nice weather too. Definitely check out town square, there is also ice skating rink if you want to try it. The town sq bells will ring every hour. I also like going to "Toomemägi" which is near town sq.
+in 2024 Tartu is EU culture capital :) https://tartu2024.ee/
+
+I personally like to walk along the river from the market towards the beach. Definitely check out town square, there is also ice skating rink if you want to try it in Winter. The town sq bells will ring every hour. I also like going to "Toomemägi" which is near town sq.
 
 ![](https://drive.google.com/file/d/1dq-_Bw6fmt9Mprm5s0y6eMkYToJiessm/view?usp=sharing)
 
