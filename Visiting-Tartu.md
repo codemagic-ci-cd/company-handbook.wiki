@@ -5,6 +5,7 @@
 1. Check weather in Estonia before traveling
 2. Buy health insurance - I recommend safetywing
 3. Get travel adapter - we have EU plug sockets
+4. Get e-sim (e.g. Airalo)
 
 ## On arrival
 
