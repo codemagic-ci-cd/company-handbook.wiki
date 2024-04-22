@@ -1,6 +1,6 @@
 This page is designed to give guidelines when thinking about Codemagic official account in X. This page should help YOU answer the question "what should we post to X" and "should we post this to X"
 
-Feel free to add more items to this list, but let's discuss them first during our DevRel weekly meetings. The idea with this page specifically is to NOT give you specific answers, but rather give some guidelines about what to consider. 
+Feel free to add more items to this list, but let's discuss them in #growth channel. The idea with this page specifically is to NOT give you specific answers, but rather give some guidelines about what to consider. 
 
 Don't worry too much when posting on X :) it's not a mission critical place where every spelling error or bad joke will cost us. It's okay to make mistakes, but important to take feedback and learn. 
 
