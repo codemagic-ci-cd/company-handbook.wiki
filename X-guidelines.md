@@ -17,7 +17,7 @@ Don't worry too much when posting on X :) it's not a mission critical place wher
 Mistakes to avoid:
 1. Half-truths. For example you CANNOT DEVELOP iOS APPS WITHOUT A MAC COMPUTER! Codemagic is not some silver bullet that will solve all your problems and eliminate the need to understand basic software development principles. Yes we make things easier, but you should still be able to think with your own head and we should rather try to help people in that than say switch your brain on autopilot and let us take care of everything.  
 2. We are not affiliated with Google
-3. Don't hint that we have some customer which in reality we don't have. 
+3. Don't hint that we have some customer which in reality we don't have or we have signed NDA with and cannot say that they are our customer. 
 
 
 
