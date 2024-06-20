@@ -156,7 +156,7 @@ VAT: EE101807487
 
 Address: Akadeemia 3, Tartu 51003, Estonia
 
-invoices to be sent to: accounting@nevercode.io
+invoices to be sent to accounting
 
 What products you should make a good case for buying
 
