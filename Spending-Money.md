@@ -148,6 +148,16 @@ If you would like to buy a new software product then ask your team lead to buy i
 
 If you're a team lead consider creating a new virtual card for one-off payments e.g. google developer licence. When making a payment by card make sure to get a copy of the receipt and send it to accounting.
 
+if possible please use the following details:
+
+company name: Nevercode OÜ
+
+VAT: EE101807487
+
+Address: Akadeemia 3, Tartu 51003, Estonia
+
+invoices to be sent to: accounting@nevercode.io
+
 What products you should make a good case for buying
 
 1. new collaboration products that require other teams to change their processes
