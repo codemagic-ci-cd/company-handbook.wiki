@@ -37,6 +37,6 @@ Sticker files:
 
 [sticker - Google Drive](https://drive.google.com/drive/u/0/folders/1UlMzlvexMFX4lDgddyNq9OVuaI0Uz4D3)
 
-Roll-up banner 
+Roll-up banner - we have ordered 80 x 200 cm 
 
 [Roll-up banner - Google Drive](https://drive.google.com/drive/folders/1U4y_QbUY5Pt4V637VGHE9zannwj5YFii?usp=sharing)
