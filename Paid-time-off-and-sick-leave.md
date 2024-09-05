@@ -22,7 +22,16 @@ Vacation days reserve is available here: https://docs.google.com/spreadsheets/d/
 
 ## Teams vacation calendars
 
-1. product + dev team https://calendar.google.com/calendar/u/0?cid=Y181ODgzMjExZDAyMDM2ZGI2MjcyMTQxMjVlM2YzODIzOGU2MzBkNWU4OWNiZTdmZWViYTNhNDA4ZTVhMWJkYTkwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+1. [Product team](https://calendar.google.com/calendar/u/0?cid=Y181ODgzMjExZDAyMDM2ZGI2MjcyMTQxMjVlM2YzODIzOGU2MzBkNWU4OWNiZTdmZWViYTNhNDA4ZTVhMWJkYTkwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
+
+> [!TIP]
+> Information for Accounting: How to Count PTO Days:
+> - `Person on vacation` - all days should be counted towards PTO.
+> - `Person day(s) off` - no days should be counted towards PTO.
+> - `Person on sick leave` - no days should be counted towards PTO.
+> - `Person on paid leave` - no days should be counted towards PTO.
+> - `Person on conference` (or specific conference name) - no days should be counted towards PTO.
+
 2. Martin https://calendar.google.com/calendar/u/0?cid=Z3JlZW5ob3VzZWNpLmNvbV8wOTI3bXJjcGs5ODBjbXYybm5wa201YmU1a0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t
 3. Customer Engineering https://calendar.google.com/calendar/u/0?cid=Y183Yjg1YTIwOTQyYzY1ZDhlZTlmMWNiNDA0NDZiYWIzODQ2ZWJiM2ZiOWNkZDk5YTEzZjVkZjA3ZDYyNmQ2NzkyQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 4. Open Source Engineering https://calendar.google.com/calendar/u/0?cid=Y183OGRjNjZlYTRlYjMzOWI0NDYwYTRhZjI3NjRjM2M0YTEzZTI5MjliNDM3ZjhiYWZmYmU1M2Q2YmRjZTJjNWI1QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
@@ -102,8 +111,3 @@ This time does not count toward your PTO.
 If you lost a family member, close relative or a child you need to take some time off. Whether it is to plan for the funeral or recover emotionally and mentally. Please talk to your Team Lead when you need to take time off and during your time off please let us know every now and then how you are doing.
 
 We can accommodate up to 2 weeks of paid time off. Anything longer than that needs to be agreed on separately and you may need to use your PTO days.
-***
-
-***
-
-***
