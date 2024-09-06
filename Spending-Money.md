@@ -14,6 +14,8 @@ Codemagic provides you with a laptop to work with. We also provide you with a ke
 
 We'd prefer you to use an Apple laptop at work. This is because most of us use this as well so it’s good to keep consistency across work computers. This means for the company that everyone can use the same software, and as we get bigger, it'll mean we're dealing with less suppliers.
 
+contacts for ordering laptops: https://www.notion.so/nevercode/Buying-Selling-Mac-computers-5fe88a4cb755476d9a57c10b1b563058?pvs=4
+
 - For engineering roles, we recommend using MacBook Pro. From our experience basic configuration with 16GB RAM and 512GB SSD disk is enough for comfortable development. Choose between 14-inch or 16-inch model depends on your mobility preferences.
 - For all other roles, we currently recommend a MacBook Air M2 in basic configuration.
 
