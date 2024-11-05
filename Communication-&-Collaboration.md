@@ -25,6 +25,7 @@ Our primary communication channel is Slack and our primary language is English. 
 1. Security - there have been several cases where we receive phishing emails or bad actors trying to fraud our team members. 
 
 Do not click on links you’re not sure about or transfer money to an account that tricks you into thinking it is Codemagic. 
+
 2. Visible and searchable internally - Slack has many useful features to promote discussions and maintain history. It’s great that all of this is available for everyone. So if you remember that you at one point said something to someone then there is a good chance you are able to find that message on Slack.
 
 Our secondary communication channel is email. Your **@nevercode.io** email is your official email. 
