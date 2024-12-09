@@ -1,6 +1,8 @@
 Great teams have critical thinking and can explain cause and effect of their efforts
 
-# Marketing team
+THIS PAGE IS OUTDATED
+
+# Marketing team - WE DON'T HAVE MARKETING TEAM AT THE MOMENT
 
 - responsible for customer acquisition, which means attracting new users to use and pay for our product.
     - increasing new demand measured by net new revenue brought in each month
@@ -14,11 +16,11 @@ Great teams have critical thinking and can explain cause and effect of their eff
     
     While it may be challenging to track every user action, a successful campaign or activity that increases new revenues is a strong indicator of a successful strategy.
 
-# Developer Relations team
+# Developer Relations team - We don't have DEVREL TEAM AT THE MOMENT
 
 DevRel team is newest team and information about this team can change. This info represent current initiatives. 
 
-**DevRel team responsibilities**
+**DevRel team responsibilities** 
 
 - creating and maintaining learning resources for people new to Codemagic
 - advocating for Codemagic in developer communities
