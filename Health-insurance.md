@@ -15,4 +15,4 @@ If you buy premium health insurance with similar benefits as Safety Wing premium
 
 You can reach him in Slack 
 
-If don't have premium health insurance, but would like one. Please ask Aleksis :) 
+If don't have premium health insurance, but would like one. Please ask Martin :) 
