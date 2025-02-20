@@ -119,18 +119,18 @@ Just start a new thread in the `#cm-metrics` channel to describe what informatio
 
 TBD
 
-## Open Source Engineering team (5 people) - Team Lead is Darshan Kawar
+## Open Source Engineering team - Team Lead is Darshan Kawar
 
 The Open Source Engineering team’s main responsibility is to carry out the work described in the contracts Nevercode has with Google for issue triage and bug fixing. Team members have occasionally collaborated with other teams by writing articles for the Codemagic blog or representing the company by giving talks at conferences. The best way to request resources for something like that is to put the idea forward at CFM. 
 
-## Customer Engineering team (3 people) - Team Lead is Nihal Agazade
+## Developer Support team - Team Lead is Nihal Agazade
 
-The Customer Engineering team takes care of customer support, sales and acquisition.
+The Developer Support team takes care of customer support and inbound sales requests.
 
-### Customer support engineers:
+### Developer support engineers:
 
 - Giving technical support to billing enabled customers via the Intercom chat widget.
-- Supporting free tier customers on channels such as Community Slack and GitHub discussions.
+- Supporting free tier customers on channels such as Community Discord and GitHub discussions.
 - Responsible for customer retention.
 
 ### Solutions engineers:
@@ -138,4 +138,16 @@ The Customer Engineering team takes care of customer support, sales and acquisit
 - Responsible for evaluations and POCs (Proof of Concepts).
 - Deal with inbound prospects, demos and technical sales.
 - Adding sample projects that demonstrate product value.
-- Responsible for growing the number of HVC (High Value Customers).
+- Contribute towards growing the number of HVC (High Value Customers).
+
+## Sales team (5 people) - Team Lead is Martin Remmelgas
+
+The sales team at Codemagic exists because some customers cannot use our product with a self-service option. 
+
+Self-service may not be available for new features, for example, if the self-service option does not exist yet or we have not built it on purpose (e.g. a new experimental feature we're gathering feedback for). 
+
+Some customers may not be able to self-service because they may require us to fill out security and compliance questions or maybe they require invoicing and cannot, therefore use a card for payment - https://github.com/codemagic-ci-cd/company-handbook/wiki/Pricing-Philosophy
+
+Sales also tries to come up with ways to promote the service to attract new customers. Sales are best suited for this because they are responsible for talking to the customer from the start of the sale to the end of the sale and thereafter as well. So they have a very good understanding of what people are interested in and why.  
+
+We don't have specific roles yet in the team, but generally speaking everyone gets assigned a project and everyone is expected to take on inbound leads round-robin style. 
