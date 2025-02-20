@@ -11,8 +11,8 @@ This means if you go to book a time at a private clinic or paid service in Eston
 The company can offer you Safetywing premium health insurance which has worldwide coverage (excluding the US)
 We cover in-patient, outpatient, dental, vision, screening & vaccines, wellness (mental health), and maternity (20% co-insurance). 
 
-If you buy premium health insurance with similar benefits as Safety Wing premium or alan.com or what we use in Estonia - https://terviselahendus.ee/en you can reimburse the cost of your health insurance by asking our CEO Martin and he will assist you further. 
+If you buy premium health insurance with similar benefits as Safety Wing premium or alan.com or what we use in Estonia - https://terviselahendus.ee/en you can reimburse the cost of your health insurance by asking Anu and he will assist you further. 
 
-You can reach him in Slack 
+You can reach her on Slack 
 
-If don't have premium health insurance, but would like one. Please ask Martin :) 
+If don't have premium health insurance, but would like one. Please ask Anu :) 
