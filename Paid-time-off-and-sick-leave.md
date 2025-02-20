@@ -1,5 +1,7 @@
 # Paid time off and sick leave
 
+reviewed 20 feb 2025
+
 It is important to take time off to recharge batteries and refresh your mind so you can come back to Codemagic with renewed energy and be prepared to do your best work ever!
 
 Everyone gets 29 days of paid time off in a year. You earn these holidays progressively as you work in the company. That being said if you want to go on holiday without having the required PTO days in your reserve talk to your team lead and see if it would still be possible!
@@ -111,3 +113,4 @@ This time does not count toward your PTO.
 If you lost a family member, close relative or a child you need to take some time off. Whether it is to plan for the funeral or recover emotionally and mentally. Please talk to your Team Lead when you need to take time off and during your time off please let us know every now and then how you are doing.
 
 We can accommodate up to 2 weeks of paid time off. Anything longer than that needs to be agreed on separately and you may need to use your PTO days.
+
