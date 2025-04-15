@@ -35,7 +35,7 @@ Vacation days reserve is available here: https://docs.google.com/spreadsheets/d/
 > - `Person on conference` (or specific conference name) - no days should be counted towards PTO.
 
 2. Accounting + Martin https://calendar.google.com/calendar/u/0?cid=Z3JlZW5ob3VzZWNpLmNvbV8wOTI3bXJjcGs5ODBjbXYybm5wa201YmU1a0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t
-3. Customer Engineering https://calendar.google.com/calendar/u/0?cid=Y183Yjg1YTIwOTQyYzY1ZDhlZTlmMWNiNDA0NDZiYWIzODQ2ZWJiM2ZiOWNkZDk5YTEzZjVkZjA3ZDYyNmQ2NzkyQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+3. Developer Support https://calendar.google.com/calendar/u/0?cid=Y183Yjg1YTIwOTQyYzY1ZDhlZTlmMWNiNDA0NDZiYWIzODQ2ZWJiM2ZiOWNkZDk5YTEzZjVkZjA3ZDYyNmQ2NzkyQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 4. Open Source Engineering https://calendar.google.com/calendar/u/0?cid=Y183OGRjNjZlYTRlYjMzOWI0NDYwYTRhZjI3NjRjM2M0YTEzZTI5MjliNDM3ZjhiYWZmYmU1M2Q2YmRjZTJjNWI1QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 5. Sales https://calendar.google.com/calendar/u/0?cid=Y181ZDIxYjZkN2UxNjg2ZjI0YThhMGFjY2Y1NDEwNWVjYmNlZTBkM2YxYWYyZjljNzgxNzRlZDJmMmRjNjZhNTc3QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 
