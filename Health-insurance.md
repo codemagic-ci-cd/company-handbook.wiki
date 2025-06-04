@@ -43,18 +43,16 @@ Example of generic insurance all over the world (excluding US, Hong Kong, Singap
 
 Up to $1.5M per policy year
 
-For medically necessary expenses,
-including, but not limited to:
+For medically necessary expenses, including, but not limited to:
+* Hospitalization & surgeries
+* Ambulance transportation
+* Cancer treatment
 
-Hospitalization & surgeries
-Ambulance transportation
-Cancer treatment
-
-outpatient - $5000
-screenings & vaccines - $500
-vision - $500 (Eye exams, standard lens enhancement & contact lenses once every 12 months; frames once every 24 months)
-dental - $1500
-Maternity - $ 4,500 with a 20% deductible (Covers medically necessary costs for pregnancy and childbirth.) Including pre and post-natal check-ups for up to 30 days following discharge. 10-month waiting period from signing up for insurance and being eligible for this coverage)
+* outpatient - 000
+* screenings & vaccines - 00
+* vision - 00 (Eye exams, standard lens enhancement & contact lenses once every 12 months; frames once every 24 months)
+* dental - 500
+* Maternity - $ 4,500 with a 20% deductible (Covers medically necessary costs for pregnancy and childbirth.) Including pre and post-natal check-ups for up to 30 days following discharge. 10-month waiting period from signing up for insurance and being eligible for this coverage)
 
 
 
