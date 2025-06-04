@@ -81,6 +81,8 @@ Don't look at Slack and don't look at emails
 
 Public holidays do not count towards PTO. This means if you request time off do not request it for weekend. for 1 week from Monday to Monday (returning to work on next Monday) then you use 5 PTO days. If on the other hand there was a public holiday on Friday you will have used 4 PTO days instead because public holidays do not count towards PTO. You should still request for PTO by stating the time you will go on vacation and time time you will return to work. We will calculate the days you have remaining.
 
+(not concerning product team) Every month Anu will ask you to confirm your PTO taken in the given month. This is to ensure that all your PTO is accounted for. Please double check if you had PTO this month and if you have entered it in the calendar 
+
 PTO balance is available here: https://docs.google.com/spreadsheets/d/1XxddloqL69crLVeCVS2Xwya32rtNOU6DHCr2lPHrBHE/edit?usp=sharing
 
 ## Carrying over PTO days from one year to another
