@@ -21,21 +21,21 @@ We cover in-patient, outpatient, dental, vision, screening & vaccines, wellness 
 
 examples of limits in Estonia when you have public health insurance and want private in addition to that: 
 
-6 month period:
+12 month period:
 
-Outpatient treatment - Deductible 20% - 2000 €
+Outpatient treatment - Deductible 20% - 4000 €
 
-Special diagnostics - Deductible 20% Remaining 150 €
+Special diagnostics - Deductible 20% Remaining 300 €
 
-Hospital care - Deductible 20% - 500 €
+Hospital care - Deductible 20% - 1000 €
 
-Mental health - Deductible 20% - 200 €
+Mental health - Deductible 20% - 400 €
 
-Outpatient rehabilitation - Deductible 20% - 75 €
+Outpatient rehabilitation - Deductible 20% - 150 €
 
-Preventive health checks - Deductible 20% - 100 €
+Preventive health checks - Deductible 20% - 200 €
 
-Dental care - Deductible 20% - 100 €
+Dental care - Deductible 20% - 200 €
 
 
 
