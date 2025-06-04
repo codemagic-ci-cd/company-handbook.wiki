@@ -48,10 +48,10 @@ For medically necessary expenses, including, but not limited to:
 * Ambulance transportation
 * Cancer treatment
 
-* outpatient - 000
-* screenings & vaccines - 00
-* vision - 00 (Eye exams, standard lens enhancement & contact lenses once every 12 months; frames once every 24 months)
-* dental - 500
+* outpatient - $ 5000
+* screenings & vaccines - $ 500
+* vision - $ 500 (Eye exams, standard lens enhancement & contact lenses once every 12 months; frames once every 24 months)
+* dental - $ 500
 * Maternity - $ 4,500 with a 20% deductible (Covers medically necessary costs for pregnancy and childbirth.) Including pre and post-natal check-ups for up to 30 days following discharge. 10-month waiting period from signing up for insurance and being eligible for this coverage)
 
 
