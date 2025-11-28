@@ -68,7 +68,7 @@ of valuable software.</i>
 
 In CI/CD context, when releasing software there is also typically a process to carry out. This is to make sure that you can release software often and securely. Each team has their own way of doing it, but it usually follows the existing CI pipeline (hence CI/CD) and involves other teams as well in addition to devs e.g. product, quality assurance, manager, beta testers. 
 
-**Why do you need some tool for this continuous delivery process? **
+**Why do you need some tool for this continuous delivery process?**
 
 1. sharing your application binaries for testing or progress updates means they would need to be shared individually or uploaded to the correct place once the CI pipeline is finished.
 
