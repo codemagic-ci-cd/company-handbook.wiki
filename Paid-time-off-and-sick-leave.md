@@ -67,7 +67,7 @@ Mark yourself out of office in gmail settings and set an out of office email whi
 >Hi, 
 >
 >Thank you for your email. I'm on vacation and back on 27 March. I will not be checking my email regularly. For urgent matters please contact >our CTO or Head of Sales
->Vladimir Tokarev - email@domain.com for Sales - Kevin Suhajda email@domain.com 
+>Vladimir Markov - email@domain.com for Sales - Kevin Suhajda email@domain.com 
 >Cheers,
 >Martin Remmelgas
 
