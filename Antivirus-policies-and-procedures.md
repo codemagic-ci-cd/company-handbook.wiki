@@ -11,3 +11,7 @@ Codemagic believes introducing new 3rd party tooling for anti-virus is not only 
 Employees are required to keep up to date with the latest security patches of macOS software. 
 
 exceptions may be granted if sufficient controls are present. The CTO is responsible for approving non-macOS devices. 
+
+# Browser anti-malware
+
+Only approved browsers that come with built-in anti-malware software are allowed to ensure safe browsing. Allowed browsers include Safari, Chrome, Arc, and Firefox. If you'd like to extend this list, please ask Martin.  
