@@ -1,3 +1,5 @@
+last reviewed: 16 Jan 2026 by Martin Remmelgas
+
 Codemagic employees use Mac computers as their workstations and rely on Mac built-in security features including, but not limited to 
 
 * XProtect - Antivirus
