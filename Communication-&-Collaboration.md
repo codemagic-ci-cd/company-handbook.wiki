@@ -61,7 +61,7 @@ We are a relatively young company, but we already have some personalities formin
 
 Requesting for resources means that you request somebody to take significant amount of time out of their day and focus on things other than what is their current task. This does not include for example quick feedback on reading an article or responding to a product idea etc. An example of requesting for resources is for example filling in a security questionnaire or asking devrel team to dogfood a feature or take part of a webinar/conference or write an article. 
 
-## Product team (Team Lead is Mikhail Tokarev)
+## Product team (Team Lead is Martin Remmelgas)
 
 Rule of 👍
 
@@ -79,20 +79,19 @@ There are several cases when you might want to escalate an issue:
 All issue escalations should be raised in the `#cm-help` channel. When you provide the reason for the escalation, you can tag a specific `@dev-` group depending on the nature of the issue.
 
 > ❗ **Only in the case of service disruption:** if no one is replying in Slack for 30 minutes or longer, you can call the responsible persons on their mobile phone, in the following order:
-> 1. `@tokarev` (CTO)
-> 2. `@vladimir` (Senior Software Engineer)
-> 3. `@priit` (Senior Software Engineer)
+> 1. `@vladimir` (Senior Software Engineer)
+> 2. `@priit` (Senior Software Engineer)
 > You can find the phone number in Slack.
 
 ### New product features & ideas
 
 Please post your idea in the `#cm-ideas` channel. Thank you! 🙌
 
-### Sales Team (4 people) Team lead is Martin Jeret
+### Sales Team (5 people) Team lead is Kevin Suhajda
 
-Sales will be successful in 2024 if they can generate interest in Codemagic products through sales activities and create sales opportunities from that interest
+Sales will be successful if they can generate interest in Codemagic products through sales activities and create sales opportunities from that interest and convert those opportunities into won deals. 
 
-We generate interest primarily by building relationships - contacting potential customers and attending events. 
+We generate interest primarily by building relationships - contacting potential customers, attending events, and running sales campaigns. 
 
 Sales opportunities are those people/teams who are interested in Codemagic and we have had a call with them and can explain why they want to use us now. 
 
@@ -103,7 +102,7 @@ Currently, we aim to handle pre-sale activities inside the Customer Engineering 
 
 ### Marketing requests
 
-Marketing requests should be raised in the `#marketing` channel.
+Marketing requests should be raised in the `#growth` channel.
 
 > ⚠️ We used to have a practice where the marketing team requested changes in direct messages — this should be avoided in all cases.
 
@@ -119,13 +118,9 @@ Just start a new thread in the `#cm-metrics` channel to describe what informatio
 
 TBD
 
-## Open Source Engineering team - Team Lead is Darshan Kawar
-
-The Open Source Engineering team’s main responsibility is to carry out the work described in the contracts Nevercode has with Google for issue triage and bug fixing. Team members have occasionally collaborated with other teams by writing articles for the Codemagic blog or representing the company by giving talks at conferences. The best way to request resources for something like that is to put the idea forward at CFM. 
-
 ## Developer Support team - Team Lead is Nihal Agazade
 
-The Developer Support team takes care of customer support and inbound sales requests.
+The Developer Support team takes care of customer support and spotting product ideas from customer issues
 
 ### Developer support engineers:
 
@@ -133,21 +128,14 @@ The Developer Support team takes care of customer support and inbound sales requ
 - Supporting free tier customers on channels such as Community Discord and GitHub discussions.
 - Responsible for customer retention.
 
-### Solutions engineers:
-
-- Responsible for evaluations and POCs (Proof of Concepts).
-- Deal with inbound prospects, demos and technical sales.
-- Adding sample projects that demonstrate product value.
-- Contribute towards growing the number of HVC (High Value Customers).
-
 ## Sales team (5 people) - Team Lead is Martin Remmelgas
 
-The sales team at Codemagic exists because some customers cannot use our product with a self-service option. 
+The sales team at Codemagic exists because 
+
+1. Sales is best suited to understand how to attract new customers because they are responsible for getting customers interested in Codemagic, understanding their problems very well, defining a winning strategy, and coming up with campaigns to scale this message. 
+
+2. Some customers cannot use our product with a self-service option.
 
 Self-service may not be available for new features, for example, if the self-service option does not exist yet or we have not built it on purpose (e.g. a new experimental feature we're gathering feedback for). 
 
 Some customers may not be able to self-service because they may require us to fill out security and compliance questions or maybe they require invoicing and cannot, therefore use a card for payment - https://github.com/codemagic-ci-cd/company-handbook/wiki/Pricing-Philosophy
-
-Sales also tries to come up with ways to promote the service to attract new customers. Sales are best suited for this because they are responsible for talking to the customer from the start of the sale to the end of the sale and thereafter as well. So they have a very good understanding of what people are interested in and why.  
-
-We don't have specific roles yet in the team, but generally speaking everyone gets assigned a project and everyone is expected to take on inbound leads round-robin style. 
