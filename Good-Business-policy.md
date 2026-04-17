@@ -1,5 +1,7 @@
 Business Ethics, Anti-Bribery & Corruption, Anti-Money Laundering, and Prevention of the Facilitation of Tax Evasion Policy
 
+last reviewed 17 April 2026
+
 # 1. Introduction
 
 Codemagic ("the Company") is committed to conducting business with the highest ethical standards and in full compliance with all applicable laws and regulations. This policy sets out the principles and guidelines to ensure compliance with laws related to anti-bribery and corruption, anti-money laundering, and the prevention of tax evasion facilitation.
