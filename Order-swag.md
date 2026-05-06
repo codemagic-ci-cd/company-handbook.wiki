@@ -6,9 +6,13 @@ Most of this info is publicly available at this time we keep vendor information 
 
 For events, we have used an agency called Tenandone or Feiss in Estonia. Neither are good and require about 6 weeks' notice. The best quality we have had recently is with a company called quack.es from Logrono Spain during the NSSpain conference. 
 
-If you order shirts, then go for the best quality print - DTG (direct to garment). Otherwise, you will get a shirt that feels like there is a large sticker on the back that is both uncomfortable and makes you sweat easily. Moreover, if there is a large sticker on the back, it comes off easily during wash. 
+If you order shirts, then go for the best quality print - DTG (direct to garment). BEWARE! There are very different quality you can get. There are DTG prints that feel like there is a sticker on the back and there are those that are very good quality. 
 
 Best practice for ordering shirts is to plan the quantity and logistics 1-2 months ahead. 
+
+# International shipping
+
+If you have event in EU buy from EU, otherwise you need to deal with expensive shipping, taxes and risks with shirts ending up in customs. For US orders we have used custom Ink. 
 
 
 Comics t-shirt design (can’t do through sticker mule)
