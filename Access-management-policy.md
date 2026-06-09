@@ -23,7 +23,7 @@ Access Management is part of our information security policy to manage risk with
 - Codemagic prefers to use passwordless systems as much as possible. If applicable we enforce two- or multi-factor authentication.
 - If passwords are required then Codemagic requires the use of strong passwords and employees are trained to use the 1Password password manager.
 
-[Password policy](https://www.notion.so/Password-policy-149ecfcb474149a992f61947eb229c49?pvs=21)
+[Password policy](https://github.com/codemagic-ci-cd/company-handbook/wiki/Password-policy)
 
 **Security monitoring**
 
