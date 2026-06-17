@@ -12,7 +12,7 @@ Best practice for ordering shirts is to plan the quantity and logistics 1-2 mont
 
 # International shipping
 
-If you have event in EU buy from EU, otherwise you need to deal with expensive shipping, taxes and risks with shirts ending up in customs. For US orders we have used custom Ink. 
+If you have event in EU buy from EU, otherwise you need to deal with expensive shipping, taxes and risks with shirts ending up in customs. For US orders we have used [Custom Ink](https://www.customink.com/). 
 
 
 Comics t-shirt design (can’t do through sticker mule)
