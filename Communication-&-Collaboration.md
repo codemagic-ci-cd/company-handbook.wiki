@@ -1,6 +1,6 @@
 # Communication
 
-Codemagic has about 30 people from 15 different countries working from Portugal to Australia. Having clear communication is very important to succeeding as a team.
+Codemagic has about 30 people from about 15 different countries working from Portugal to South Korea. Having clear communication is very important to succeeding as a team.
 
 This page is designed to help guide us on communicating both internally and externally. 
 
@@ -61,7 +61,9 @@ We are a relatively young company, but we already have some personalities formin
 
 Requesting for resources means that you request somebody to take significant amount of time out of their day and focus on things other than what is their current task. This does not include for example quick feedback on reading an article or responding to a product idea etc. An example of requesting for resources is for example filling in a security questionnaire or asking devrel team to dogfood a feature or take part of a webinar/conference or write an article. 
 
-## Product team (Team Lead is Martin Remmelgas)
+## Product team (Team Lead is Margus Kerma)
+
+We also have Head of Product - Leonardo which for communication purposes is more in product management than product development. so the below is concerning product development.
 
 Rule of 👍
 
@@ -87,7 +89,7 @@ All issue escalations should be raised in the `#cm-help` channel. When you provi
 
 Please post your idea in the `#cm-ideas` channel. Thank you! 🙌
 
-### Sales Team (5 people) Team lead is Kevin Suhajda
+### Sales Team (4 people) Team lead is Kevin Suhajda
 
 Sales will be successful if they can generate interest in Codemagic products through sales activities and create sales opportunities from that interest and convert those opportunities into won deals. 
 
@@ -98,7 +100,7 @@ Sales opportunities are those people/teams who are interested in Codemagic and w
 
 ### Pre-sale & sales activity
 
-Currently, we aim to handle pre-sale activities inside the Customer Engineering team. If for some reason you need to involve the Product team, it should be agreed with the CTO first. Use the `#sales-discussion` channel or CFM meeting to share the sales opportunity and the problem you need help with.
+Currently, we aim to handle pre-sale activities inside the Customer Engineering team. If for some reason you need to involve the Dev team, it should be agreed with the CTO first. Use the `#sales` channel to share the sales opportunity and the problem you need help with.
 
 ### Marketing requests
 
@@ -128,7 +130,7 @@ The Developer Support team takes care of customer support and spotting product i
 - Supporting free tier customers on channels such as Community Discord and GitHub discussions.
 - Responsible for customer retention.
 
-## Sales team (5 people) - Team Lead is Martin Remmelgas
+## Sales team (4 people) - Team Lead is Kevin Suhajda
 
 The sales team at Codemagic exists because 
 
