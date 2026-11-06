@@ -45,3 +45,18 @@ Requests for an exception to this policy must be submitted to the CTO for approv
 ## Violations & Enforcement
  
 Any known violations of this policy should be reported to the CTO. Violations of this policy may result in immediate withdrawal or suspension of system and network privileges and/or disciplinary action, in accordance with company procedures, up to and including termination of employment.
+
+
+FAQ:
+
+We have an asset management policy, which operates under the asset-based inventory management principles.
+
+The GCP asset lists are reviewed annually by asset owners, and any anomalies are flagged by the asset owners.  
+
+Inventory operates similarly, where accounting reviews the inventory and flags discrepancies. Management then acts on that. 
+
+Asset owners review assets in the inventory annually (this is outside the Cloud assets inventory) 
+
+During asset reviews, we also review access to those assets. 
+
+Mac hardware inventory is kept up to date monthly by the Platform team and reconciled by the accountant against invoices. 
