@@ -18,6 +18,8 @@ exceptions may be granted if sufficient controls are present. The CTO is respons
 
 Only approved browsers that come with built-in anti-malware software are allowed to ensure safe browsing. Allowed browsers include Safari, Chrome, Arc, and Firefox. If you'd like to extend this list, please ask Martin.  
 
+# FAQ
+
 Who is responsible for maintaining the device inventory? Management
 
 How devices are added when someone joins and removed or returned when someone leaves? according to offboarding and onboarding policies
