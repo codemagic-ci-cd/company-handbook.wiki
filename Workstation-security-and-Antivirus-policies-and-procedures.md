@@ -1,4 +1,4 @@
-last reviewed: 16 Jan 2026 by Martin Remmelgas
+last reviewed: 6 Nov 2026 by Martin Remmelgas
 
 Codemagic employees use Mac computers as their workstations and rely on Mac built-in security features including, but not limited to 
 
@@ -17,3 +17,13 @@ exceptions may be granted if sufficient controls are present. The CTO is respons
 # Browser anti-malware
 
 Only approved browsers that come with built-in anti-malware software are allowed to ensure safe browsing. Allowed browsers include Safari, Chrome, Arc, and Firefox. If you'd like to extend this list, please ask Martin.  
+
+Who is responsible for maintaining the device inventory? Management
+
+How devices are added when someone joins and removed or returned when someone leaves? according to offboarding and onboarding policies
+
+How often employees are asked to provide evidence that their devices are secure? at least once a year
+
+How you make sure the inventory covers all employees and contractors, for example by checking it against the HR or payroll list? Accountanting reviews the table monthly and flags any discrepencies
+
+What happens if a device doesn’t meet the requirements, who follows up and how it gets fixed? The team lead for that particular device owner. 
