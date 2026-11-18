@@ -19,3 +19,4 @@ set up your codemagic email signature - https://docs.google.com/document/d/16W4-
 * [Risk Management Policy](https://github.com/codemagic-ci-cd/company-handbook/wiki/Risk-management)
 * [Secure Development Policy](https://github.com/codemagic-ci-cd/company-handbook/wiki/Security-Development-and-Operations)
 * [Vendor Management Policy](https://github.com/codemagic-ci-cd/company-handbook/wiki/Vendor-management-policy)
+* [Vulnerability Management Policy](https://github.com/codemagic-ci-cd/company-handbook/wiki/Vulnerability-management-policy)
