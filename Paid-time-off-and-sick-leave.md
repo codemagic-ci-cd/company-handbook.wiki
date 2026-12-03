@@ -1,6 +1,6 @@
 # Paid time off and sick leave
 
-reviewed 9 Dec 2025
+reviewed 3 Dec 2026
 
 It is important to take time off to recharge batteries and refresh your mind so you can come back to Codemagic with renewed energy and be prepared to do your best work ever!
 
@@ -25,18 +25,9 @@ Vacation days reserve is available here: https://docs.google.com/spreadsheets/d/
 ## Teams vacation calendars
 
 1. [Product team](https://calendar.google.com/calendar/u/0?cid=Y181ODgzMjExZDAyMDM2ZGI2MjcyMTQxMjVlM2YzODIzOGU2MzBkNWU4OWNiZTdmZWViYTNhNDA4ZTVhMWJkYTkwQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20)
-
-> [!TIP]
-> Information for Accounting: How to Count PTO Days:
-> - `Person on vacation` - all days should be counted towards PTO.
-> - `Person day(s) off` - no days should be counted towards PTO.
-> - `Person on sick leave` - no days should be counted towards PTO.
-> - `Person on paid leave` - no days should be counted towards PTO.
-> - `Person on conference` (or specific conference name) - no days should be counted towards PTO.
-
-2. Accounting https://calendar.google.com/calendar/u/0?cid=Z3JlZW5ob3VzZWNpLmNvbV8wOTI3bXJjcGs5ODBjbXYybm5wa201YmU1a0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t
+2. Accounting & Ryan https://calendar.google.com/calendar/u/0?cid=Z3JlZW5ob3VzZWNpLmNvbV8wOTI3bXJjcGs5ODBjbXYybm5wa201YmU1a0Bncm91cC5jYWxlbmRhci5nb29nbGUuY29t
 3. Developer Support https://calendar.google.com/calendar/u/0?cid=Y183Yjg1YTIwOTQyYzY1ZDhlZTlmMWNiNDA0NDZiYWIzODQ2ZWJiM2ZiOWNkZDk5YTEzZjVkZjA3ZDYyNmQ2NzkyQGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
-4. Open Source Engineering https://calendar.google.com/calendar/u/0?cid=Y183OGRjNjZlYTRlYjMzOWI0NDYwYTRhZjI3NjRjM2M0YTEzZTI5MjliNDM3ZjhiYWZmYmU1M2Q2YmRjZTJjNWI1QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
+4. Patch team: https://calendar.google.com/calendar/embed?src=c_551e68d19603ee7dda8cbdb995a901c6cb04bae2a43b5e812f1ebb0f32a19558%40group.calendar.google.com&ctz=Europe%2FRome
 5. Sales https://calendar.google.com/calendar/u/0?cid=Y181ZDIxYjZkN2UxNjg2ZjI0YThhMGFjY2Y1NDEwNWVjYmNlZTBkM2YxYWYyZjljNzgxNzRlZDJmMmRjNjZhNTc3QGdyb3VwLmNhbGVuZGFyLmdvb2dsZS5jb20
 
 # Making a Time off request
@@ -67,7 +58,7 @@ Mark yourself out of office in gmail settings and set an out of office email whi
 >Hi, 
 >
 >Thank you for your email. I'm on vacation and back on 27 March. I will not be checking my email regularly. For urgent matters please contact >our CTO or Head of Sales
->Vladimir Markov - email@domain.com for Sales - Kevin Suhajda email@domain.com 
+>CTO - email@domain.com for Sales - Kevin email@domain.com 
 >Cheers,
 >Martin Remmelgas
 
